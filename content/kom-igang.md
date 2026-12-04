@@ -12,7 +12,8 @@ Okänt ord? Se [ordlistan](../ordlista/).
 ### Köp en radio
 
 Köp en radio för **868 MHz**.
-Versioner för 915 MHz eller 433 MHz fungerar inte i Sverige.
+Versioner för 915 MHz fungerar inte i Sverige.
+Versioner för 433 MHz har begränsningar i Sverige så det rekommenderas inte och kommer inte funka att flasha för 868MHz.
 
 Vanliga val:
 
@@ -49,8 +50,7 @@ Kontrollera att värdena stämmer:
 | SF | {{< radio "sf" >}} |
 | CR | {{< radio "cr" >}} |
 
-Alla radior måste ha exakt samma värden.
-Annars hör de inte varandra.
+Alla radior måste ha exakt samma värden annars hör de inte varandra (förutom CR värdet men 8 är rekommenderat).
 
 ### Sätt ett namn och skicka en advert
 
@@ -67,6 +67,16 @@ Gå med i kanalen `{{< radio "channel" >}}`:
 3. Välj **Join a hashtag channel**.
 4. Skriv `{{< radio "channel" >}}` och spara.
 
+Det är rekommenderat att använda regioner på kanalerna för att inte meddelanden ska skickas iväg långt utanför Sverige och ta onödig plats på bandet.
+Till exempel kan man välja **se** på Public kanalen för att meddelanden inte ska gå till Norge och vidare till Danmark vilket det kan göra ibland.
+
+5. Tryck på de tre punkterna när man är inne i #varmland kanalen.
+6. Tryck på **Ange regionbegränsning**.
+7. Tryck på **+**.
+8. Skriv in **se17**.
+9. Välj **se17**
+
+
 Skriv hej i kanalen. Du kan också skriva i kanalen **Public**.
 Får du inget svar? Fråga på [Discord]({{< radio "discord" >}}).
 
@@ -76,9 +86,9 @@ Får du inget svar? Fråga på [Discord]({{< radio "discord" >}}).
 
 - **Högre är bättre.** En radio i ett fönster på övervåningen når mycket längre än en i fickan.
 - **Antennen ska stå rakt upp.**
-- **Byt antenn.** Antennen som följer med är ofta dålig.
+- **Byt antenn.** Antennen som följer med kan ofta vara dålig.
   En bra antenn för 868 MHz gör oftast mer nytta än en dyrare radio.
-  Kontrollera att den är gjord för 868 MHz.
+  Kontrollera att den är gjord för 868 MHz. Helst med en NanoVNA.
 - **Metall, betong och skog dämpar signalen.**
 
 Ungefär hur långt det når:
@@ -96,6 +106,7 @@ Kontrollera radioinställningarna.
 Ett fel värde räcker för att du inte hör någon.
 Det kan också vara för långt till närmaste repeater.
 Se [kartan](../karta/) för var repeatrarna finns.
+Andra noder skickar inte advert så ofta, så ha din nod påslagen i 24h för att lyckas höra andras advert.
 {{% /details %}}
 
 {{% details title="Behöver jag en licens?" closed="true" %}}

@@ -46,17 +46,24 @@ layout: hextra-home
 
 <div class="content hx:w-full hx:mt-12">
 
-## Om nätet
+## Om Meshcore nätet
 
 Värmland Mesh är en grupp privatpersoner som bygger ett MeshCore-nät i Värmland.
-MeshCore använder LoRa-radio på 868 MHz.
-Varje radio kan skicka vidare meddelanden till andra radior.
-Repeatrar på höga platser gör att meddelanden når längre.
+Nätet består av repeatrar som skickar vidare meddelanden till andra repeatrar den når.
+MeshCore använder LoRa-radio på 868 MHz, det medför att signalerna kan nå långt men begränsas av att repeatern behöver i princip fri sikt till nästa repeater.
+Därav behöver repeatrar sitta högt upp för att nå långt. 
 Nätet är öppet för alla och kostar inget att använda.
+
+## Meshtastic
+Vi valde att gå över från Meshtastic till Meshcore efter en träff våren 2026 på grund av problem med störningar från elmätare i Karlstad.
+Meshtastic använder också LoRa men på 869.525MHz som är precis där störningen fanns. Meshcore är lite högre i frekvens på 869.618MHz vilket gjorde att det är utanför frekvensen som elmätarna kommunicerar på.
+En annan skilland är att Meshtastic är mer gjort för att vara ad hoc, vilket funkar bra om man är en grupp användare på vandring i fjällen till exempel.
+Meshcore däremot är mer tänkt till att byggas upp som en infrastruktur där repeatrarna är ryggraden, vilket passar mer i hur vi tänkt att meshnätet ska fungera i Värmland. 
+Vill man använda Meshtastic så rekommenderar vi att köra förinställning `European Union 868MHz (Narrow)` vilket arbetar på 869.44165MHz och på så vis inte påverkas av elmätare och kolliderar inte med Meshcore.
 
 ## Radioinställningar
 
-Alla noder i Värmland använder samma inställningar.
+Alla noder i Värmland behöver använda samma inställningar.
 I appen väljer du förvalet **{{< radio "preset" >}}**.
 
 | Inställning | Värde |
@@ -65,18 +72,19 @@ I appen väljer du förvalet **{{< radio "preset" >}}**.
 | Bandbredd | {{< radio "bandwidth" >}} kHz |
 | Spreading factor (SF) | {{< radio "sf" >}} |
 | Coding rate (CR) | {{< radio "cr" >}} |
-| Region | `{{< radio "region" >}}` |
 
 ## Kanaler
 
-| Kanal | Används till |
-|---|---|
-| Public | Den öppna kanalen. Alla MeshCore-användare ser den. |
-| `{{< radio "channel" >}}` | Prat om nätet i Värmland. |
+| Kanal | Används till | Rekommenderad region |
+|---|---|---|
+| Public | Den öppna kanalen. Alla MeshCore-användare ser den. | se |
+| `{{< radio "channel" >}}` | Kanal för oss i Värmland. | se17 |
+| #test | För att skicka testmeddelanden. | se17 |
+| #bot | För att skriva och få svar från bottar. | se17 |
 
 ## Namn på noder
 
-Fasta noder får namn efter formatet `SE[kommunkod]-[Plats]`, till exempel `SE1780-KarlstadREP`.
+Repeatrar ska ha namn efter formatet `SE[kommunkod]-[Plats]`, till exempel `SE1780-Drottninggatan`. eller `SE-[iatakod]-[Plats]`, till exempel `SE-KSD-Drottninggatan`
 Se [Sätt upp en repeater](repeater/#namn-och-position) för alla kommunkoder.
 
 ## Gå med
