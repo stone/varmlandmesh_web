@@ -37,21 +37,20 @@ Spara lösenordet. Du behöver det för att logga in på repeatern från appen.
 ### Namn och position
 
 Namnet följer formatet `SE[kommunkod]-[Plats]`.
-Lägg gärna till `REP` i slutet för en repeater.
 
 ```text
-set name SE1780-KarlstadREP
+set name SE1780-Drottninggatan
 set lat 59.3793
 set lon 13.5036
 ```
 
 Använd bara a–z, A–Z och siffror i namnet.
 Å, ä och ö tar mer plats.
-Namnet får vara högst 22 tecken om noden även delar sin position.
+Namnet bör vara högst 22 tecken om noden även delar sin position.
 
 Positionen anges med decimaler.
 Du hittar den på till exempel [latlong.net](https://www.latlong.net).
-Står repeatern hemma? Flytta positionen några hundra meter.
+Står repeatern hemma? Flytta positionen några hundra meter för att värna integriteten.
 
 Kommunkoder i Värmland:
 
@@ -66,18 +65,30 @@ get dutycycle
 set dutycycle 10
 ```
 
-### Region
-
-Sätt regionen till Värmland (`{{< radio "region" >}}`).
-Tillåt även trafik utan region (`*`), så att den också kommer fram.
+### Antal bytes i identifierare
+Detta är en inställning för att minimera risk för dubbletter i nätet, det underlättar också när man vill se vilken rutt meddelanden tar.  
 
 ```text
-region def eu|* europe|eu se se17
+set path.hash.mode 2
+```
+
+### Region
+
+Varje repeater behöver ha ställt in alla regioner som kan tänkas vilja användas i området.
+Så här är vad en repeater i Karlstad behöver ställa in:
+
+```text
+region def eu|* europe|eu se se17 se1780
 region allowf *
 region save
 ```
+`region allowf *` gör att standard trafik utan inställd region tillåts också.
+Sätter du upp en repeater i Kil så byter du bara ut `se1780` mot `se1715`. 
+Skulle en repeater stå på gränsen mellan två kommuner så användarna i båda kommunerna har nytta av den så kan man helt enkelt ställa in båda regionerna `se1780 se1715`.
 
 Läs mer om regioner på [meshat.se](https://meshat.se/meshcore/regioner/).
+
+För högt placerade repeatrar så behöver man justera inställningar beroende på hur många andra repeatrar den kan nå, läs mer på [meshat.se/meshcore/satt-upp-egen-repeater/](https://meshat.se/meshcore/satt-upp-egen-repeater/).
 
 ### Berätta för oss
 

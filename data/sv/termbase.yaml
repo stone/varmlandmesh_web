@@ -8,7 +8,7 @@
   definition: Strömsnål Bluetooth. Telefonen pratar med radion via BLE.
 - term: Coding rate
   abbr: CR
-  definition: Hur mycket extra data som skickas för att rätta fel. Alla radior i nätet måste ha samma värde.
+  definition: Hur mycket extra data som skickas för att rätta fel.
 - term: Companion
   definition: Firmware för en radio som du använder ihop med appen i telefonen.
 - term: Duty cycle
