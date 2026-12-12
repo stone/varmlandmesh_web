@@ -1,0 +1,1109 @@
+{
+ "schema": 1,
+ "generated": "2026-12-12T16:05:39.652396847Z",
+ "sources": {
+  "mqtt": {
+   "count": 85,
+   "ok": true
+  }
+ },
+ "bbox": {
+  "s": 58.8,
+  "n": 61.1,
+  "w": 11.6,
+  "e": 14.5
+ },
+ "count": 85,
+ "nodes": [
+  {
+   "id": "016c92fffb6cbdb7",
+   "key": "016c92fffb6cbdb7673ac8f74acf304bf361b051f4c5210dd234a18992ec5abb",
+   "name": "SE-KSD-Almarskogen-016c",
+   "type": "repeater",
+   "lat": 59.440436,
+   "lon": 13.472893,
+   "last": "2026-12-12T09:17:06.476755Z",
+   "advert": "2026-12-12T09:17:06.476755Z"
+  },
+  {
+   "id": "04eae7cd3a411cfb",
+   "key": "04eae7cd3a411cfb66c3c8dafd630cd9e82fddf8f58f5b88bd708042299c1ce3",
+   "name": "SE-Arvika-Graninge",
+   "type": "repeater",
+   "lat": 59.674921,
+   "lon": 12.604086,
+   "last": "2026-12-12T15:13:47.228778Z",
+   "advert": "2026-12-12T15:13:47.228778Z"
+  },
+  {
+   "id": "056a89a5f8b6c6df",
+   "key": "056a89a5f8b6c6dfc768bd1d7b15788e3fe8f6e9a98ebfff99c4f9c055a0311c",
+   "name": "SE-KSD-JoMo-Yttertjärn",
+   "type": "repeater",
+   "lat": 59.383881,
+   "lon": 13.741856,
+   "last": "2026-12-12T13:54:05.948897Z",
+   "advert": "2026-11-21T04:55:19.736887Z"
+  },
+  {
+   "id": "0abf69ab6feb7016",
+   "key": "0abf69ab6feb701689ab14a314d0904bcb1c510da8620700cb7b256ea86b7e4c",
+   "name": "SE-KSD-Solis",
+   "type": "repeater",
+   "lat": 59.37714,
+   "lon": 13.49895,
+   "last": "2026-12-11T20:15:07.531292Z",
+   "advert": "2026-12-11T20:15:07.531292Z"
+  },
+  {
+   "id": "1297e152b83d9f0f",
+   "key": "1297e152b83d9f0ff6c349dda3d8cc04f338fc5e25dc389305549aad995cc69a",
+   "name": "SM4VWD-Test",
+   "type": "repeater",
+   "lat": 59.251752,
+   "lon": 14.440459,
+   "last": "2026-12-12T11:26:39.420367Z",
+   "advert": "2026-11-22T09:50:25.609748Z"
+  },
+  {
+   "id": "18f3344c6b548f63",
+   "key": "18f3344c6b548f636ab5be0e36f011206b048785d9c61705e6b4f0edf29972d6",
+   "name": "Skog SR1",
+   "type": "repeater",
+   "lat": 60.262939,
+   "lon": 12.88836,
+   "last": "2026-11-29T04:33:54.662453Z",
+   "advert": "2026-11-29T04:33:54.662453Z"
+  },
+  {
+   "id": "1961d700637cbeb3",
+   "key": "1961d700637cbeb3e0d6555940d7748cd6a0846da0a079f0dc8e97cb4ea996f6",
+   "name": "SE-KSD-Nobelgymnasiet",
+   "type": "repeater",
+   "lat": 59.39847,
+   "lon": 13.52228,
+   "last": "2026-12-12T13:52:46.182344Z",
+   "advert": "2026-12-12T13:52:46.182344Z"
+  },
+  {
+   "id": "205beefe82df19c7",
+   "key": "205beefe82df19c70e9ee238bd045fc0cac1a68332733b06e496b33514264042",
+   "name": "SE1715-SK4AV-1",
+   "type": "repeater",
+   "lat": 59.58622,
+   "lon": 13.30765,
+   "last": "2026-12-12T13:46:59.337690595Z",
+   "advert": "2026-12-03T07:35:41.339057Z"
+  },
+  {
+   "id": "264eaa861247cbc6",
+   "key": "264eaa861247cbc6120b432d9147c67cedfdf7755f576a2301ff9dfeec051294",
+   "name": "SE1780-SK4AV-Gränviken",
+   "type": "repeater",
+   "lat": 59.406631,
+   "lon": 13.72593,
+   "last": "2026-12-12T13:38:33.04613Z",
+   "advert": "2026-12-12T13:38:33.04613Z"
+  },
+  {
+   "id": "2d0c26841baae299",
+   "key": "2d0c26841baae29904f140a8711e8be3d750a5938e5f3482cd82a503d4262fa7",
+   "name": "SE1883-KgaLunedet",
+   "type": "repeater",
+   "lat": 59.387889,
+   "lon": 14.418351,
+   "last": "2026-12-03T06:21:42.267573Z",
+   "advert": "2026-12-03T06:21:42.267573Z"
+  },
+  {
+   "id": "344ba4270e5afff8",
+   "key": "344ba4270e5afff8fe350002d85cf81eb78fb54aa09bb9a1fbb58057aab2eeeb",
+   "name": "test ",
+   "type": "repeater",
+   "lat": 59.878074,
+   "lon": 12.341481,
+   "last": "2026-11-27T16:40:07.805337Z",
+   "advert": "2026-11-27T16:40:07.805337Z"
+  },
+  {
+   "id": "34df8a633a1e6e06",
+   "key": "34df8a633a1e6e06f65026982dd44c0ae054669fa046031921bab464a2303116",
+   "name": "SE1715-Säbyberget",
+   "type": "repeater",
+   "lat": 59.58398,
+   "lon": 13.30369,
+   "last": "2026-12-12T13:42:55.245577139Z",
+   "advert": "2026-12-12T13:42:55.245577139Z"
+  },
+  {
+   "id": "359598db132540ca",
+   "key": "359598db132540ca5f42bf2be634e381cea812897da4783ee106dcb868ec0ceb",
+   "name": "HammarMK-3",
+   "type": "repeater",
+   "lat": 59.32947,
+   "lon": 13.51345,
+   "last": "2026-12-12T10:26:50Z",
+   "advert": "2026-12-11T21:26:28.509896Z"
+  },
+  {
+   "id": "3e2543be62079ab1",
+   "key": "3e2543be62079ab13dab1c0c8eb3a373d1fde09780c74ed304be96d0dfb93888",
+   "name": "SE1715-Mon",
+   "type": "repeater",
+   "lat": 59.513773,
+   "lon": 13.340923,
+   "last": "2026-12-12T15:09:17.183987Z",
+   "advert": "2026-12-12T15:09:17.183987Z"
+  },
+  {
+   "id": "3f1e179f10e2369c",
+   "key": "3f1e179f10e2369cabdd4e4612aaae2b5793a20aa9e85887430505fd8260cbe5",
+   "name": "SE-KSD-Viken",
+   "type": "repeater",
+   "lat": 59.37714,
+   "lon": 13.49895,
+   "last": "2026-12-08T15:00:59.008759Z",
+   "advert": "2026-12-08T15:00:59.008759Z"
+  },
+  {
+   "id": "3fe28bc66db1354e",
+   "key": "3fe28bc66db1354e465167d77a224076729049f6bfc54ccab6f6207093a99edb",
+   "name": "SE1785-Råtakahöjden",
+   "type": "repeater",
+   "lat": 59.402612,
+   "lon": 12.518099,
+   "last": "2026-12-12T04:13:29.324676Z",
+   "advert": "2026-12-12T04:13:29.324676Z"
+  },
+  {
+   "id": "45a4b185382938a7",
+   "key": "45a4b185382938a7ed7b455873d9c752cc3a07df8fcca41f1ae7ef3ad4873e20",
+   "name": "SE1715-SK4AV-Kil 1",
+   "type": "repeater",
+   "lat": 59.501219,
+   "lon": 13.314135,
+   "last": "2026-12-11T11:15:57.669366Z",
+   "advert": "2026-12-11T11:15:57.669366Z"
+  },
+  {
+   "id": "45d1492e35a33980",
+   "key": "45d1492e35a33980e77e27a43cee6665ca9858f0364e89a25ceeeff79a3743e0",
+   "name": "SE1715-SäbyRoomObs",
+   "type": "room",
+   "lat": 59.58258,
+   "lon": 13.317607,
+   "last": "2026-12-12T16:04:34.595465Z",
+   "advert": "2026-12-12T12:50:02.88947066Z"
+  },
+  {
+   "id": "468470ef4228fe0a",
+   "key": "468470ef4228fe0ac2d0ff9819cbf4b93ab568938e77c7bd69df2ba0783750e4",
+   "name": "Graninge",
+   "type": "repeater",
+   "lat": 59.67491,
+   "lon": 12.60413,
+   "last": "2026-11-28T21:36:30.619905Z",
+   "advert": "2026-11-28T21:36:30.619905Z"
+  },
+  {
+   "id": "46e3de161322041d",
+   "key": "46e3de161322041df8749fd86b3687f33e77038464072c2c09c728528c196f2c",
+   "name": "SE1862-Karlshagen",
+   "type": "repeater",
+   "lat": 59.249003,
+   "lon": 14.437156,
+   "last": "2026-12-12T16:04:26.641516Z",
+   "advert": "2026-12-12T09:11:09.577883Z"
+  },
+  {
+   "id": "47801d16cefd874c",
+   "key": "47801d16cefd874cc555c1359e86f39b1da2c2dcaef328f418cc6706f377313d",
+   "name": "SE-KSD-65672R",
+   "type": "repeater",
+   "lat": 59.418869,
+   "lon": 13.680704,
+   "last": "2026-12-05T07:27:32.058775Z",
+   "advert": "2026-12-05T07:27:32.058775Z"
+  },
+  {
+   "id": "4825cef6c68313f6",
+   "key": "4825cef6c68313f68d4dd9d1429564ae23bdb13a9ae297d58b8a0b66d60a5f37",
+   "name": "SE1781-O132REP",
+   "type": "repeater",
+   "lat": 59.30767,
+   "lon": 14.10907,
+   "last": "2026-12-11T07:47:01.64559Z",
+   "advert": "2026-11-24T09:51:12.296304Z"
+  },
+  {
+   "id": "4cd95d41b5f8eca0",
+   "key": "4cd95d41b5f8eca06c90d12edcb82da73510dd1e474c05b9cde12914649063c1",
+   "name": "SE1783-Värmullsåsen",
+   "type": "repeater",
+   "lat": 60.01555,
+   "lon": 13.7299,
+   "last": "2026-12-12T16:05:22.928599Z",
+   "advert": "2026-12-12T15:46:57.434871Z"
+  },
+  {
+   "id": "4e9f86d07ceb6180",
+   "key": "4e9f86d07ceb618027ac64ba2d8bfd12803b85b9c8fe5a04aab11194bb7cb3cf",
+   "name": "SE1781-klippel.se",
+   "type": "repeater",
+   "lat": 59.099554,
+   "lon": 14.107291,
+   "last": "2026-12-12T16:05:38.142461Z",
+   "advert": "2026-12-12T15:22:54.346574Z"
+  },
+  {
+   "id": "4f63ccf411d515ef",
+   "key": "4f63ccf411d515ef3c63090f86ea0b45824c754a90999ae85f4992275f060d0f",
+   "name": "SE1780-RomstadRep1",
+   "type": "repeater",
+   "lat": 59.37936,
+   "lon": 13.47678,
+   "last": "2026-12-07T08:17:59.560888Z",
+   "advert": "2026-12-07T08:17:59.560888Z"
+  },
+  {
+   "id": "50aba146b1ac9ceb",
+   "key": "50aba146b1ac9ceb7297d5b73b8f13ce7b64669a189be54287bc8f8fa0da4b01",
+   "name": "SE1862-Nordhojd",
+   "type": "repeater",
+   "lat": 59.228175,
+   "lon": 14.375905,
+   "last": "2026-12-12T07:44:02.101614398Z",
+   "advert": "2026-12-12T07:44:02.101614398Z"
+  },
+  {
+   "id": "50ba5da240dd72d0",
+   "key": "50ba5da240dd72d092e5074147cd008b23873abd715edda9f1335465174ef425",
+   "name": "SE1780-SK4AV-Skattkärr",
+   "type": "repeater",
+   "lat": 59.41894,
+   "lon": 13.68037,
+   "last": "2026-12-11T23:35:22.456939Z",
+   "advert": "2026-12-11T23:35:22.456939Z"
+  },
+  {
+   "id": "52b704dc7951654f",
+   "key": "52b704dc7951654f5861b10a58e553eee25c6b1dd05d8b3a945ae67ff85f517a",
+   "name": "SE-KSD-S61-heltec",
+   "type": "companion",
+   "lat": 59.394873,
+   "lon": 13.61788,
+   "last": "2026-12-11T21:41:22.333902Z",
+   "advert": "2026-12-11T21:41:22.333902Z"
+  },
+  {
+   "id": "52d2a4ca0281a229",
+   "key": "52d2a4ca0281a229ad3486b0bdd7407c855d882266d02b18ac6ee839af037c22",
+   "name": "Leif S-66",
+   "type": "companion",
+   "lat": 60.316739,
+   "lon": 12.698443,
+   "last": "2026-12-10T10:41:28.955483Z",
+   "advert": "2026-12-10T10:41:28.955483Z"
+  },
+  {
+   "id": "556e6c5e3cde01c0",
+   "key": "556e6c5e3cde01c0924ba7fa0d72583e0f84df51002a419374350a9dfbab379e",
+   "name": "SE 65671 BÅTHAMN",
+   "type": "repeater",
+   "lat": 59.409034,
+   "lon": 13.672308,
+   "last": "2026-12-10T17:59:54.971387Z",
+   "advert": "2026-11-17T23:52:13.87214Z"
+  },
+  {
+   "id": "5703a97f7d0ef364",
+   "key": "5703a97f7d0ef36450a0db6c42dc35253652aedb4244272d7349c19775966c33",
+   "name": "SE1781-Linnevalstorp",
+   "type": "repeater",
+   "lat": 59.07998,
+   "lon": 14.23877,
+   "last": "2026-12-12T15:50:33.845232Z",
+   "advert": "2026-12-12T15:50:33.845232Z"
+  },
+  {
+   "id": "5861136f713e07f5",
+   "key": "5861136f713e07f55e7f7ade5c0f15b61525d53362655b83054f2f44b525a80d",
+   "name": "SE1781-NärkevägenREP",
+   "type": "repeater",
+   "lat": 59.31097,
+   "lon": 14.13753,
+   "last": "2026-12-12T15:13:31.05104Z",
+   "advert": "2026-12-12T15:13:31.05104Z"
+  },
+  {
+   "id": "5866f11cdc8e06dc",
+   "key": "5866f11cdc8e06dc5cf390d98c1dd2c12f01fa24c6b5d57b4304b96be2af2566",
+   "name": "SE-KSD-Himlabacken",
+   "type": "repeater",
+   "lat": 59.38924,
+   "lon": 13.45857,
+   "last": "2026-12-11T09:15:04.277457Z",
+   "advert": "2026-12-11T09:15:04.277457Z"
+  },
+  {
+   "id": "5a38d010ce8aee0a",
+   "key": "5a38d010ce8aee0a5d5041fc2609a0d1ba40aa35dfffb0f52fe59026ceb43bda",
+   "name": "SE-KSD-Tuggelite",
+   "type": "repeater",
+   "lat": 59.4234,
+   "lon": 13.43903,
+   "last": "2026-12-12T16:04:23.088831Z",
+   "advert": "2026-12-11T17:45:40.707203015Z"
+  },
+  {
+   "id": "60f6d8332f58f6dc",
+   "key": "60f6d8332f58f6dc470b0e8cdd1b36a220959c659e3ee04dc4acf1ad73d8e11b",
+   "name": "SE1780-SK4AV-Grän",
+   "type": "repeater",
+   "lat": 59.40539,
+   "lon": 13.72487,
+   "last": "2026-12-12T15:19:46.403963Z",
+   "advert": "2026-12-12T15:19:46.403963Z"
+  },
+  {
+   "id": "62978ddba353cb1c",
+   "key": "62978ddba353cb1c59f4b88ad9a1e173f177816f96b9bf3d0a60f40cae30b41d",
+   "name": "SE1715-Hökberget",
+   "type": "repeater",
+   "lat": 59.56164,
+   "lon": 13.37547,
+   "last": "2026-12-12T13:48:34.348421Z",
+   "advert": "2026-12-03T07:38:17.478124535Z"
+  },
+  {
+   "id": "6336e304edd0e753",
+   "key": "6336e304edd0e7533760726c5d18b1b82ed42301f394c2738766cad4b4bea636",
+   "name": "SE1780-SkareRoom",
+   "type": "room",
+   "lat": 59.4337,
+   "lon": 13.4313,
+   "last": "2026-11-28T08:14:52.859941Z",
+   "advert": "2026-11-28T08:14:52.859941Z"
+  },
+  {
+   "id": "64943a80fe6b75e6",
+   "key": "64943a80fe6b75e69eeacc7fd3b2b8217d0f77b0de4c8b396f9f409db4565ea1",
+   "name": "SE1761-SK4AV-Lovnas",
+   "type": "repeater",
+   "lat": 59.33423,
+   "lon": 13.533263,
+   "last": "2026-12-12T14:00:34.944521Z",
+   "advert": "2026-12-12T14:00:34.944521Z"
+  },
+  {
+   "id": "73d533291e2183b8",
+   "key": "73d533291e2183b842160e50bd510e925abab54ab382714b2a8726b969508b01",
+   "name": "SE-KSD-Våxnäs-Room",
+   "type": "room",
+   "lat": 59.387005,
+   "lon": 13.46004,
+   "last": "2026-12-12T16:04:20.823689Z",
+   "advert": "2026-12-09T18:07:57.636909Z"
+  },
+  {
+   "id": "74b5ec889b26b94c",
+   "key": "74b5ec889b26b94c5cc0e488aaa1328c3c867dbcffd7465bf23c80d5ead6291e",
+   "name": "SE1715-Kil-Trångsta",
+   "type": "repeater",
+   "lat": 59.555381,
+   "lon": 13.26385,
+   "last": "2026-12-12T15:46:13.805599Z",
+   "advert": "2026-12-04T10:51:29.838867Z"
+  },
+  {
+   "id": "75535832235acd3b",
+   "key": "75535832235acd3bef9b4ec4cefe7422cea7a872ed5ceed28c9579b51d790502",
+   "name": "SE-KSD-ALSTER-S61",
+   "type": "repeater",
+   "lat": 59.394975,
+   "lon": 13.61776,
+   "last": "2026-12-12T16:04:09.30016Z",
+   "advert": "2026-12-12T15:03:55.364914Z"
+  },
+  {
+   "id": "7a24369e47ebb1d8",
+   "key": "7a24369e47ebb1d8dce88d04bdcf6cf7111731d59fbc7eb4c316f17d8468a937",
+   "name": "SE1780-SK4AV-BOT",
+   "type": "companion",
+   "lat": 59.386982,
+   "lon": 13.460182,
+   "last": "2026-12-01T18:24:13.250157Z",
+   "advert": "2026-12-01T18:24:13.250157Z"
+  },
+  {
+   "id": "7fbe93c0976d9608",
+   "key": "7fbe93c0976d96089efa4a6a7cac7da7f2f99d1c70bfa7a6da139ed94407f996",
+   "name": "SE-Eda Charlottenberg",
+   "type": "repeater",
+   "lat": 59.876952,
+   "lon": 12.342274,
+   "last": "2026-11-29T13:52:41.722218Z",
+   "advert": "2026-11-29T13:52:41.722218Z"
+  },
+  {
+   "id": "82bdd0c6e611243c",
+   "key": "82bdd0c6e611243ca503166b81153596ac7fc2999f592444ce6f958e20d205b7",
+   "name": "SE-SkareRoom",
+   "type": "repeater",
+   "lat": 59.434004,
+   "lon": 13.431769,
+   "last": "2026-11-19T12:06:29.985697Z",
+   "advert": "2026-11-19T12:06:29.001615Z"
+  },
+  {
+   "id": "846a105bb0609324",
+   "key": "846a105bb06093248e03a8c499c163106417c05f6dec17a446b933033409b5d3",
+   "name": "SE1715-Fagerås",
+   "type": "repeater",
+   "lat": 59.52271,
+   "lon": 13.24105,
+   "last": "2026-12-12T01:58:46.980847Z",
+   "advert": "2026-11-18T04:53:25.154125Z"
+  },
+  {
+   "id": "84a24c9d137d9ad9",
+   "key": "84a24c9d137d9ad937004fa2e547e5ffe7b5da2b1822b9524c24560b1a98c085",
+   "name": "SE1781-Strömsberg",
+   "type": "companion",
+   "lat": 59.110993,
+   "lon": 14.1657,
+   "last": "2026-12-12T00:03:14.05953Z",
+   "advert": "2026-12-12T00:03:14.05953Z"
+  },
+  {
+   "id": "8e8975d1a12588b7",
+   "key": "8e8975d1a12588b7136ca47cddc8ca63f6ce0fec2a22d3b66d8c65a5e0dd6cc5",
+   "name": "SE-KSD-Muris",
+   "type": "repeater",
+   "lat": 59.376321,
+   "lon": 13.487529,
+   "last": "2026-12-10T20:24:21.727226Z",
+   "advert": "2026-12-10T20:24:21.727226Z"
+  },
+  {
+   "id": "905001b85990c155",
+   "key": "905001b85990c155dd6d285e23a728c2aa54eaa10fcf3eebf2df9481072df30a",
+   "name": "SE1715-Storstrandhöjd",
+   "type": "repeater",
+   "lat": 59.587318,
+   "lon": 12.97663,
+   "last": "2026-12-11T14:50:27.671694Z",
+   "advert": "2026-12-11T14:50:27.671694Z"
+  },
+  {
+   "id": "922d9c32ae047680",
+   "key": "922d9c32ae04768056dfd3619c6ff8c48e76f8db22fb3cd77afd17f8169bfb6b",
+   "name": "SE1761-SK4AV-Djupsundet",
+   "type": "repeater",
+   "lat": 59.34549,
+   "lon": 13.489292,
+   "last": "2026-12-11T22:34:22.78488Z",
+   "advert": "2026-12-11T22:34:22.78488Z"
+  },
+  {
+   "id": "922e7b73ba4847b2",
+   "key": "922e7b73ba4847b2e66b95de61575e64841780cf95673178fd85d9bf291c6415",
+   "name": "Test",
+   "type": "repeater",
+   "lat": 59.330623,
+   "lon": 14.46147,
+   "last": "2026-12-12T14:51:54.891631Z",
+   "advert": "2026-12-12T14:51:54.891631Z"
+  },
+  {
+   "id": "93085e2a398fe1ee",
+   "key": "93085e2a398fe1ee76eb5a7c5fdbd6e24d94255c6579d1812eac44a29bb707c4",
+   "name": "SM4TFE_Room",
+   "type": "room",
+   "lat": 59.317593,
+   "lon": 14.481294,
+   "last": "2026-12-12T15:40:20.885692Z",
+   "advert": "2026-12-12T15:40:20.885692Z"
+  },
+  {
+   "id": "96d4fee967f211d2",
+   "key": "96d4fee967f211d26e90b7f696615b2da7737e00f46cda82bb746fc945c79c41",
+   "name": "Anonymous",
+   "type": "companion",
+   "lat": 59.052985,
+   "lon": 12.704508,
+   "last": "2026-11-19T18:04:44.351543Z",
+   "advert": "2026-11-19T18:04:44.351543Z"
+  },
+  {
+   "id": "970812574fa5aa4c",
+   "key": "970812574fa5aa4c4629fc67c5160f26ae863985cb42f231e933f8aec6193ad2",
+   "name": "SE1780-SK4AV-Stodene",
+   "type": "repeater",
+   "lat": 59.448207,
+   "lon": 13.429673,
+   "last": "2026-12-12T16:03:37.459833Z",
+   "advert": "2026-12-12T14:59:07.149712Z"
+  },
+  {
+   "id": "a2727ab7773bec9f",
+   "key": "a2727ab7773bec9ff2caad236b23c46c0f7b7c87139c7a22a7ff55c5420eb165",
+   "name": "SE1492-Amal-Rep01",
+   "type": "repeater",
+   "lat": 59.056938,
+   "lon": 12.71093,
+   "last": "2026-12-12T16:02:32.091111Z",
+   "advert": "2026-12-12T13:46:18.076977Z"
+  },
+  {
+   "id": "a75348b8135f3085",
+   "key": "a75348b8135f3085f0966fc44739b9f6d77bfa124c5e87b7f71f444624d98861",
+   "name": "SE-1780-SK4AV-Skare",
+   "type": "repeater",
+   "lat": 59.433899,
+   "lon": 13.4317,
+   "last": "2026-12-12T09:22:09.373751Z",
+   "advert": "2026-12-12T09:22:09.373751Z"
+  },
+  {
+   "id": "a9856bfc7ba0c1f4",
+   "key": "a9856bfc7ba0c1f454c0050690dad5e22e77b24de7a9587a0ab1c16cacb62e27",
+   "name": "SM4TFE_Dual",
+   "type": "companion",
+   "lat": 59.85002,
+   "lon": 13.13005,
+   "last": "2026-11-27T04:56:10.695119Z",
+   "advert": "2026-11-27T04:56:10.695119Z"
+  },
+  {
+   "id": "ac6751b9c5359589",
+   "key": "ac6751b9c53595890576e8b27a1c7023f52a23ad56de36901e1946f477470408",
+   "name": "SE1783-Mossberg",
+   "type": "repeater",
+   "lat": 60.15653,
+   "lon": 13.50082,
+   "last": "2026-11-28T02:54:34.388255Z",
+   "advert": "2026-11-28T02:54:34.388255Z"
+  },
+  {
+   "id": "acfec7262fd4c702",
+   "key": "acfec7262fd4c702b83c8759dd71e7d88b096c715768db21db74df75f2927ac3",
+   "name": "SE1862-Kungshag",
+   "type": "repeater",
+   "lat": 59.120281,
+   "lon": 14.377265,
+   "last": "2026-12-12T13:14:13.394945Z",
+   "advert": "2026-12-12T13:14:13.394945Z"
+  },
+  {
+   "id": "ad5639ba1fcb3ba9",
+   "key": "ad5639ba1fcb3ba9d4988f587383dece340a1e924f00a449a638b122a39a0185",
+   "name": "SE1780-SK4AV-Bäckäng",
+   "type": "repeater",
+   "lat": 59.374136,
+   "lon": 13.870099,
+   "last": "2026-12-12T15:59:33.545818Z",
+   "advert": "2026-12-12T15:59:33.545818Z"
+  },
+  {
+   "id": "af4529fec0f714a0",
+   "key": "af4529fec0f714a0eac8edda04524b960ff6f05af4b96b45aaa04e2dc1480ccc",
+   "name": "SE-KSD-KAU0 Repeater",
+   "type": "repeater",
+   "lat": 59.404008,
+   "lon": 13.581894,
+   "last": "2026-12-12T12:11:06.50387Z",
+   "advert": "2026-11-20T13:37:08.058503Z"
+  },
+  {
+   "id": "b1e02feb78a0d839",
+   "key": "b1e02feb78a0d8390f017a612ec7b6cd359ffe9e37fa3c30c042cb032aa7d6f8",
+   "name": "SM4URM-10",
+   "type": "companion",
+   "lat": 59.448058,
+   "lon": 13.429331,
+   "last": "2026-12-08T08:14:39.965596Z",
+   "advert": "2026-12-08T08:14:39.965596Z"
+  },
+  {
+   "id": "b69d89881b0cb9c6",
+   "key": "b69d89881b0cb9c6df30afdf13b8d65a4ddba6cbe8ac88794434295e00f8269f",
+   "name": "SA4JPK-9",
+   "type": "companion",
+   "lat": 59.555384,
+   "lon": 13.263961,
+   "last": "2026-12-08T05:47:16.116835Z",
+   "advert": "2026-12-08T05:47:16.116835Z"
+  },
+  {
+   "id": "b7f7afef1ee3ac5d",
+   "key": "b7f7afef1ee3ac5de7ff3faeb7493af712285b402f70e77fc3abd9aaee90ec17",
+   "name": "SE1780_SK4AV_Järpetan",
+   "type": "repeater",
+   "lat": 59.42313,
+   "lon": 13.484999,
+   "last": "2026-12-12T10:18:40.349578Z",
+   "advert": "2026-12-12T10:18:40.349578Z"
+  },
+  {
+   "id": "ba10ba05b4558741",
+   "key": "ba10ba05b4558741e3f2cdaa2f4267a89a5a3ddb9f70a2b96ce817033fe19733",
+   "name": "Se-ksd-s61-T1000",
+   "type": "companion",
+   "lat": 59.39487,
+   "lon": 13.61778,
+   "last": "2026-12-11T21:31:36.400357Z",
+   "advert": "2026-12-11T21:31:36.400357Z"
+  },
+  {
+   "id": "be0b1631bbe8f04a",
+   "key": "be0b1631bbe8f04a5d960b2ededd1b57e149f09797a106cc81311b8eea1e787e",
+   "name": "SE1737-Bengtsfallshöjd",
+   "type": "repeater",
+   "lat": 60.273258,
+   "lon": 12.920739,
+   "last": "2026-11-29T00:03:38.830728Z",
+   "advert": "2026-11-29T00:03:38.830728Z"
+  },
+  {
+   "id": "c590aa3f4430ca65",
+   "key": "c590aa3f4430ca65ad65d06d47800aab553bdb1e37d3bd34a924b3bb754bf04e",
+   "name": "SE1783-HagforsAirport",
+   "type": "repeater",
+   "lat": 60.02549,
+   "lon": 13.582549,
+   "last": "2026-12-12T15:38:15.208807Z",
+   "advert": "2026-12-12T15:38:15.208807Z"
+  },
+  {
+   "id": "cdf6e95c283f8e25",
+   "key": "cdf6e95c283f8e25d11d366ecf574b55318a3ba273bbbeb73fed9ed411f21181",
+   "name": "SE-KSD_ALSTER-S61",
+   "type": "repeater",
+   "lat": 59.3951,
+   "lon": 13.616973,
+   "last": "2026-12-08T00:02:17.343847Z",
+   "advert": "2026-12-08T00:02:17.343847Z"
+  },
+  {
+   "id": "d033c7e0ec479e33",
+   "key": "d033c7e0ec479e33882f3c3f2ce537f581699df5f3d827fe4755ebd3051d29c2",
+   "name": "SE-KSD-JoMo-mobil",
+   "type": "companion",
+   "lat": 59.386261,
+   "lon": 13.714317,
+   "last": "2026-12-10T18:46:54.763779Z",
+   "advert": "2026-12-08T16:38:17.31489Z"
+  },
+  {
+   "id": "d1c6c6cd52f67118",
+   "key": "d1c6c6cd52f671184f3ce634ba05f750ef26771f340de2dab20812ef453837c4",
+   "name": "SE1761-SK4AV-BOT",
+   "type": "companion",
+   "lat": 59.33433,
+   "lon": 13.527906,
+   "last": "2026-12-12T16:02:25.218292Z",
+   "advert": "2026-12-10T15:23:00.876791Z"
+  },
+  {
+   "id": "d2fccf51d98ec90d",
+   "key": "d2fccf51d98ec90d388f905b9fa884e53f02a6330c23c77f2e62e7e7b25390af",
+   "name": "SE1783-Mo-Gröcken",
+   "type": "repeater",
+   "lat": 60.182721,
+   "lon": 13.344658,
+   "last": "2026-12-12T01:34:45.058074Z",
+   "advert": "2026-12-12T01:34:45.058074Z"
+  },
+  {
+   "id": "d64f7380cd28fa8c",
+   "key": "d64f7380cd28fa8ce5aaf8b728504e4f5f4851b972c0047aefdcc700214db5f3",
+   "name": "SE-KSD-Hultsberg",
+   "type": "repeater",
+   "lat": 59.39035,
+   "lon": 13.44267,
+   "last": "2026-12-09T13:35:00.733867Z",
+   "advert": "2026-12-09T13:35:00.733867Z"
+  },
+  {
+   "id": "d79fbd84e31d7dcd",
+   "key": "d79fbd84e31d7dcd388695832a0ceb4233037b794858dc192ba06ed548dcb50b",
+   "name": "SE-KSD-JoMo-Hemma",
+   "type": "companion",
+   "lat": 59.405413,
+   "lon": 13.702618,
+   "last": "2026-12-08T17:53:17.425523Z",
+   "advert": "2026-12-08T17:53:17.425523Z"
+  },
+  {
+   "id": "d7fb26fc2e48f5ad",
+   "key": "d7fb26fc2e48f5ada4dc124e67706ae817e2b2c22d4298ea7f6cd408c83272cf",
+   "name": "SE-KSD-Tormestad",
+   "type": "repeater",
+   "lat": 59.384567,
+   "lon": 13.530874,
+   "last": "2026-12-10T19:48:43.109212Z",
+   "advert": "2026-12-10T19:48:43.109212Z"
+  },
+  {
+   "id": "d872b63084c2da4d",
+   "key": "d872b63084c2da4d580acd96cd8a9efe121a63a05c96ec61c8b1f643e3237ed9",
+   "name": "SE-KSD-Jakobsberg-RPT1",
+   "type": "repeater",
+   "lat": 59.36441,
+   "lon": 13.47601,
+   "last": "2026-12-12T11:41:25.156749Z",
+   "advert": "2026-12-12T11:41:25.156749Z"
+  },
+  {
+   "id": "d9ba5e0ec1acae11",
+   "key": "d9ba5e0ec1acae111d02cb0bb3321af439c2c5979f7786f9c0d2ddfe84e35c4d",
+   "name": "SE-ARVIKA-DEGERANGEN",
+   "type": "repeater",
+   "lat": 59.66077,
+   "lon": 12.60763,
+   "last": "2026-12-12T15:13:27.708792Z",
+   "advert": "2026-12-12T15:13:27.708792Z"
+  },
+  {
+   "id": "e5cf875c78f72ad1",
+   "key": "e5cf875c78f72ad148a7e6dc44c95df58dcedc52e05093bfeaf01cb9605e6ea3",
+   "name": "SE-KSD-KAU1 Repeater",
+   "type": "repeater",
+   "lat": 59.40406,
+   "lon": 13.58161,
+   "last": "2026-12-12T15:06:02.807876Z",
+   "advert": "2026-12-01T15:49:24.857719Z"
+  },
+  {
+   "id": "e746c0e6a9af2e9c",
+   "key": "e746c0e6a9af2e9cc33a2c4646d64597add38e4bcbff7a61fb25bb643ab962c9",
+   "name": "SE1761-SK4AV-Jonsbol",
+   "type": "repeater",
+   "lat": 59.337142,
+   "lon": 13.501866,
+   "last": "2026-12-12T15:58:05.484818Z",
+   "advert": "2026-12-12T15:58:05.484818Z"
+  },
+  {
+   "id": "e773e1a9666689e0",
+   "key": "e773e1a9666689e02a9bba7866e8555931bf2102533ab035ac2facd36edbf6ce",
+   "name": "SE1780-Smedstadberget",
+   "type": "repeater",
+   "lat": 59.4729,
+   "lon": 13.2756,
+   "last": "2026-12-12T12:47:16.434900746Z",
+   "advert": "2026-12-12T12:47:16.434900746Z"
+  },
+  {
+   "id": "e7a80fd8a19ed28a",
+   "key": "e7a80fd8a19ed28a9d47d739a475e68687ff7463ac2e8e91b429ec8699e93756",
+   "name": "SE-Eda Charlottenberg",
+   "type": "repeater",
+   "lat": 59.876952,
+   "lon": 12.342274,
+   "last": "2026-12-11T09:35:53.67911Z",
+   "advert": "2026-12-11T09:35:53.67911Z"
+  },
+  {
+   "id": "e940568419a8f9ec",
+   "key": "e940568419a8f9ec01aadd3f3be4f46a17f3d3952bd22cb27f4fe92bd42befb2",
+   "name": "SE1781-Vänersberget",
+   "type": "repeater",
+   "lat": 59.09021,
+   "lon": 14.23297,
+   "last": "2026-12-12T15:42:18.045722326Z",
+   "advert": "2026-12-12T15:42:18.045722326Z"
+  },
+  {
+   "id": "f0347766f7a9d2c2",
+   "key": "f0347766f7a9d2c2c7dab2c3a1f9f1b2822a03aca45a90fb86108595c3992692",
+   "name": "xyzzy",
+   "type": "room",
+   "lat": 59.654487,
+   "lon": 12.591738,
+   "last": "2026-11-29T08:47:18.733835Z",
+   "advert": "2026-11-29T08:47:18.733835Z"
+  },
+  {
+   "id": "f372a7d3f90c1396",
+   "key": "f372a7d3f90c13963fe5413a02d905fe3d0796559ca474c6e05574256b2f5cbf",
+   "name": "Torggatan Väst",
+   "type": "companion",
+   "lat": 59.656123,
+   "lon": 12.593183,
+   "last": "2026-12-03T16:12:44.041743Z",
+   "advert": "2026-12-03T16:12:44.041743Z"
+  },
+  {
+   "id": "f4d1d0fea82e9a04",
+   "key": "f4d1d0fea82e9a0471cbce74cf83992a638d80d7db8de588b23acb012d528703",
+   "name": "SE1783-Observer",
+   "type": "repeater",
+   "lat": 60.180217,
+   "lon": 13.359715,
+   "last": "2026-12-12T03:24:35.369928Z",
+   "advert": "2026-12-11T23:25:16.573736Z"
+  },
+  {
+   "id": "f706a730b0b7c36f",
+   "key": "f706a730b0b7c36f3bf0140981d664dbf7ca856f40acb8907f12daa05118db78",
+   "name": "📠 SE1715 DD Term",
+   "type": "companion",
+   "lat": 59.580437,
+   "lon": 13.312133,
+   "last": "2026-12-12T13:39:24.954664Z",
+   "advert": "2026-12-12T13:39:24.954664Z"
+  },
+  {
+   "id": "fa045126bdfa2d9e",
+   "key": "fa045126bdfa2d9eb1a172a9e0c5e47a60951159fca9bdca32da77fce46e6a07",
+   "name": "SE-EDA  Observer",
+   "type": "repeater",
+   "lat": 59.883684,
+   "lon": 12.337969,
+   "last": "2026-12-12T16:03:49.237547Z",
+   "advert": "2026-12-11T19:58:07.287557Z"
+  }
+ ],
+ "links": [
+  {
+   "a": "016c92fffb6cbdb7",
+   "b": "5a38d010ce8aee0a",
+   "snr": -11.5,
+   "heard": "2026-12-04T07:04:43Z",
+   "count": 2
+  },
+  {
+   "a": "016c92fffb6cbdb7",
+   "b": "970812574fa5aa4c",
+   "snr": 10,
+   "heard": "2026-12-11T17:16:08.805139Z",
+   "count": 32
+  },
+  {
+   "a": "1297e152b83d9f0f",
+   "b": "46e3de161322041d",
+   "snr": 13,
+   "heard": "2026-11-22T09:50:25Z",
+   "count": 12
+  },
+  {
+   "a": "205beefe82df19c7",
+   "b": "45d1492e35a33980",
+   "snr": 12.25,
+   "heard": "2026-12-12T11:18:14Z",
+   "count": 33
+  },
+  {
+   "a": "205beefe82df19c7",
+   "b": "970812574fa5aa4c",
+   "snr": -10.5,
+   "heard": "2026-12-11T05:47:00.805139Z",
+   "count": 11
+  },
+  {
+   "a": "34df8a633a1e6e06",
+   "b": "45d1492e35a33980",
+   "snr": 13,
+   "heard": "2026-12-12T11:18:12Z",
+   "count": 33
+  },
+  {
+   "a": "34df8a633a1e6e06",
+   "b": "970812574fa5aa4c",
+   "snr": -11.25,
+   "heard": "2026-12-11T05:42:52.805139Z",
+   "count": 13
+  },
+  {
+   "a": "359598db132540ca",
+   "b": "75535832235acd3b",
+   "snr": -6.5,
+   "heard": "2026-12-12T10:26:50Z",
+   "count": 5
+  },
+  {
+   "a": "3e2543be62079ab1",
+   "b": "45d1492e35a33980",
+   "snr": 9,
+   "heard": "2026-12-12T11:18:02Z",
+   "count": 4
+  },
+  {
+   "a": "3e2543be62079ab1",
+   "b": "5a38d010ce8aee0a",
+   "snr": -1.5,
+   "heard": "2026-12-11T18:47:02Z",
+   "count": 5
+  },
+  {
+   "a": "3e2543be62079ab1",
+   "b": "970812574fa5aa4c",
+   "snr": 4.5,
+   "heard": "2026-12-11T17:09:12.805139Z",
+   "count": 4
+  },
+  {
+   "a": "45d1492e35a33980",
+   "b": "62978ddba353cb1c",
+   "snr": 1.5,
+   "heard": "2026-12-12T11:17:05Z",
+   "count": 33
+  },
+  {
+   "a": "45d1492e35a33980",
+   "b": "e773e1a9666689e0",
+   "snr": -2.5,
+   "heard": "2026-12-12T11:18:16Z",
+   "count": 33
+  },
+  {
+   "a": "46e3de161322041d",
+   "b": "50aba146b1ac9ceb",
+   "snr": 5.75,
+   "heard": "2026-12-11T18:33:15Z",
+   "count": 33
+  },
+  {
+   "a": "46e3de161322041d",
+   "b": "922e7b73ba4847b2",
+   "snr": 12,
+   "heard": "2026-11-22T10:25:27Z",
+   "count": 12
+  },
+  {
+   "a": "4cd95d41b5f8eca0",
+   "b": "62978ddba353cb1c",
+   "snr": -11.75,
+   "heard": "2026-12-10T09:47:32Z",
+   "count": 3
+  },
+  {
+   "a": "4cd95d41b5f8eca0",
+   "b": "c590aa3f4430ca65",
+   "snr": 12.5,
+   "heard": "2026-12-12T09:50:47Z",
+   "count": 33
+  },
+  {
+   "a": "50ba5da240dd72d0",
+   "b": "75535832235acd3b",
+   "snr": -10.25,
+   "heard": "2026-12-08T01:33:49Z",
+   "count": 2
+  },
+  {
+   "a": "5866f11cdc8e06dc",
+   "b": "75535832235acd3b",
+   "snr": -5,
+   "heard": "2026-12-11T09:14:28Z",
+   "count": 1
+  },
+  {
+   "a": "5a38d010ce8aee0a",
+   "b": "970812574fa5aa4c",
+   "snr": -8.75,
+   "heard": "2026-12-11T02:58:36Z",
+   "count": 18
+  },
+  {
+   "a": "5a38d010ce8aee0a",
+   "b": "a75348b8135f3085",
+   "snr": -6,
+   "heard": "2026-12-11T09:21:06Z",
+   "count": 6
+  },
+  {
+   "a": "5a38d010ce8aee0a",
+   "b": "b7f7afef1ee3ac5d",
+   "snr": -12,
+   "heard": "2026-12-04T07:03:46Z",
+   "count": 1
+  },
+  {
+   "a": "5a38d010ce8aee0a",
+   "b": "e773e1a9666689e0",
+   "snr": -9,
+   "heard": "2026-12-11T08:47:15Z",
+   "count": 8
+  },
+  {
+   "a": "60f6d8332f58f6dc",
+   "b": "75535832235acd3b",
+   "snr": -11.5,
+   "heard": "2026-12-11T05:18:56Z",
+   "count": 1
+  },
+  {
+   "a": "62978ddba353cb1c",
+   "b": "970812574fa5aa4c",
+   "snr": -0.25,
+   "heard": "2026-12-11T13:48:34.805139Z",
+   "count": 32
+  },
+  {
+   "a": "64943a80fe6b75e6",
+   "b": "75535832235acd3b",
+   "snr": 12,
+   "heard": "2026-12-12T02:51:55Z",
+   "count": 8
+  },
+  {
+   "a": "75535832235acd3b",
+   "b": "af4529fec0f714a0",
+   "snr": 2.75,
+   "heard": "2026-12-12T10:03:37Z",
+   "count": 5
+  },
+  {
+   "a": "75535832235acd3b",
+   "b": "cdf6e95c283f8e25",
+   "snr": 13.25,
+   "heard": "2026-12-08T00:02:17Z",
+   "count": 7
+  },
+  {
+   "a": "75535832235acd3b",
+   "b": "e5cf875c78f72ad1",
+   "snr": -3.25,
+   "heard": "2026-12-12T00:59:23Z",
+   "count": 6
+  },
+  {
+   "a": "75535832235acd3b",
+   "b": "e746c0e6a9af2e9c",
+   "snr": 2.25,
+   "heard": "2026-12-12T08:45:06Z",
+   "count": 15
+  },
+  {
+   "a": "82bdd0c6e611243c",
+   "b": "970812574fa5aa4c",
+   "snr": -2,
+   "heard": "2026-11-19T12:06:29.985697Z",
+   "count": 1
+  },
+  {
+   "a": "970812574fa5aa4c",
+   "b": "a75348b8135f3085",
+   "snr": -4.25,
+   "heard": "2026-12-11T17:16:04.805139Z",
+   "count": 24
+  },
+  {
+   "a": "970812574fa5aa4c",
+   "b": "b7f7afef1ee3ac5d",
+   "snr": -8,
+   "heard": "2026-12-11T16:17:39.805139Z",
+   "count": 24
+  },
+  {
+   "a": "970812574fa5aa4c",
+   "b": "e773e1a9666689e0",
+   "snr": -1,
+   "heard": "2026-12-11T16:47:16.805139Z",
+   "count": 32
+  }
+ ]
+}
