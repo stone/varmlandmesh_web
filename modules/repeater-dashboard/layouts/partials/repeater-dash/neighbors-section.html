@@ -1,0 +1,89 @@
+<section id="section-neighbors" class="dash-section">
+  <div class="section-header">
+    <div class="section-title-group">
+      <h2 class="section-title">Mesh Radar, Neighbors &amp; Access Control</h2>
+      <span class="section-subtitle">Direct RF links plotted by SNR ring with decoded node adverts</span>
+    </div>
+    <div class="section-toolbar">
+      <button id="btn-refresh-neighbors" class="btn btn-sm" data-requires-conn disabled>Refresh Neighbors</button>
+      <button id="btn-clear-neighbors" class="btn btn-sm btn-danger" data-requires-conn disabled>Clear Cache</button>
+    </div>
+  </div>
+
+  <div class="neighbors-grid">
+    <div class="card">
+      <div class="card-header">
+        <h3 class="card-title">RF Neighbor Radar</h3>
+        <span class="card-subtitle">Rings: +10 / 0 / -10 / -20 dB SNR</span>
+      </div>
+      <div class="card-body radar-box">
+        <svg id="mesh-radar-svg" class="radar-svg" viewBox="0 0 360 360" role="img" aria-label="Neighbor SNR radar"></svg>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h3 class="card-title">Direct Neighbors (<code>neighbors</code>)</h3>
+        <span class="card-subtitle">PubKey prefix • SNR = raw / 4</span>
+      </div>
+      <div class="card-body flush">
+        <div class="table-scroll sm">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>PubKey Prefix</th>
+                <th>Known Name</th>
+                <th>SNR</th>
+                <th>Last Heard</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="neighbors-tbody">
+              <tr><td colspan="5" class="empty-state">No direct neighbors reported.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="neighbors-subgrid">
+    <div class="card">
+      <div class="card-header">
+        <h3 class="card-title">Heard Nodes (Decoded <code>ADVERT</code>)</h3>
+        <span class="card-subtitle">Includes role, signal &amp; OpenStreetMap link when GPS present</span>
+      </div>
+      <div class="card-body flush">
+        <div class="table-scroll sm">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Name</th>
+                <th>PubKey</th>
+                <th>Role</th>
+                <th>Last SNR</th>
+                <th>Coordinates</th>
+                <th>Seen</th>
+              </tr>
+            </thead>
+            <tbody id="heard-tbody">
+              <tr><td colspan="6" class="empty-state">No ADVERT packets decoded yet.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h3 class="card-title">Access Control List (<code>get acl</code>)</h3>
+        <span class="card-subtitle">Authorized admin keys</span>
+      </div>
+      <div class="card-body">
+        <div id="acl-list" class="acl-list">
+          <div class="muted" style="font-size:12px;">Connect to view ACL entries.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

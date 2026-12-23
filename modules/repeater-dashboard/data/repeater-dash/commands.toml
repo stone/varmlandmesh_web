@@ -1,0 +1,89 @@
+[[cmd]]
+label = "ver"
+command = "ver"
+category = "info"
+hint = "Firmware version & build date"
+
+[[cmd]]
+label = "board"
+command = "board"
+category = "info"
+hint = "Hardware board & MCU"
+
+[[cmd]]
+label = "clock"
+command = "clock"
+category = "info"
+hint = "Device UTC clock"
+
+[[cmd]]
+label = "stats-core"
+command = "stats-core"
+category = "stats"
+hint = "Battery, uptime, errors, queue"
+
+[[cmd]]
+label = "stats-radio"
+command = "stats-radio"
+category = "stats"
+hint = "Noise floor, RSSI, SNR, airtime"
+
+[[cmd]]
+label = "stats-packets"
+command = "stats-packets"
+category = "stats"
+hint = "Flood/Direct RX/TX counters"
+
+[[cmd]]
+label = "neighbors"
+command = "neighbors"
+category = "mesh"
+hint = "Directly heard neighbor table"
+
+[[cmd]]
+label = "get radio"
+command = "get radio"
+category = "config"
+hint = "Current LoRa freq/bw/sf/cr"
+
+[[cmd]]
+label = "get acl"
+command = "get acl"
+category = "config"
+hint = "Authorized admin pubkeys"
+
+[[cmd]]
+label = "get name"
+command = "get name"
+category = "config"
+hint = "Node advertisement name"
+
+[[cmd]]
+label = "get tx"
+command = "get tx"
+category = "config"
+hint = "Transmit power in dBm"
+
+[[cmd]]
+label = "get repeat"
+command = "get repeat"
+category = "config"
+hint = "Repeater forwarding state"
+
+[[cmd]]
+label = "log"
+command = "log"
+category = "log"
+hint = "Dump stored packet log"
+
+[[cmd]]
+label = "advert"
+command = "advert"
+category = "action"
+hint = "Send flood advertisement"
+
+[[cmd]]
+label = "advert.zerohop"
+command = "advert.zerohop"
+category = "action"
+hint = "Send zero-hop local advert"

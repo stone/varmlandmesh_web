@@ -1,0 +1,187 @@
+<section id="section-settings" class="dash-section">
+  <div class="section-header">
+    <div class="section-title-group">
+      <h2 class="section-title">Repeater Configuration Studio</h2>
+      <span class="section-subtitle">Amber outline marks unsaved changes • batch-apply straight over USB serial</span>
+    </div>
+    <div class="section-toolbar">
+      <button id="btn-load-settings" class="btn btn-sm" data-requires-conn disabled>Load All from Repeater</button>
+      <button id="btn-apply-settings" class="btn btn-sm btn-primary" disabled>Apply Changes</button>
+    </div>
+  </div>
+
+  <div class="settings-grid">
+    <!-- 1. Identity & Location -->
+    <div class="card">
+      <div class="card-header">
+        <h3 class="card-title">Identity &amp; Location</h3>
+        <span class="badge">Live</span>
+      </div>
+      <div class="card-body">
+        <div class="form-grid-2">
+          <div class="field form-span-2" data-setting-field="name">
+            <label class="field-label" for="set-name"><span>Node Name (<code>name</code>)</span></label>
+            <input id="set-name" type="text" class="input" placeholder="e.g. ALPINE-RPT-01" />
+          </div>
+          <div class="field form-span-2" data-setting-field="owner.info">
+            <label class="field-label" for="set-owner-info"><span>Owner Info (<code>owner.info</code>)</span><span class="field-hint">Use | for newlines</span></label>
+            <input id="set-owner-info" type="text" class="input" placeholder="Site info | Contact" />
+          </div>
+          <div class="field" data-setting-field="lat">
+            <label class="field-label" for="set-lat"><span>Latitude (<code>lat</code>)</span></label>
+            <input id="set-lat" type="number" step="0.000001" class="input mono" placeholder="46.559400" />
+          </div>
+          <div class="field" data-setting-field="lon">
+            <label class="field-label" for="set-lon"><span>Longitude (<code>lon</code>)</span></label>
+            <input id="set-lon" type="number" step="0.000001" class="input mono" placeholder="7.971800" />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2. LoRa Radio & Regional Presets -->
+    <div class="card">
+      <div class="card-header">
+        <h3 class="card-title">LoRa Radio &amp; RF Tuning</h3>
+        <span class="badge badge-amber">Reboot Required</span>
+      </div>
+      <div class="card-body" style="display:flex;flex-direction:column;gap:12px;">
+        <div class="field">
+          <span class="field-label"><span>Quick Regional Presets</span></span>
+          <div id="radio-presets" class="preset-grid"></div>
+        </div>
+
+        <div class="form-grid-4" data-setting-field="radio">
+          <div class="field">
+            <label class="field-label" for="set-radio-freq">Freq (MHz)</label>
+            <input id="set-radio-freq" type="number" step="0.0001" class="input mono" />
+          </div>
+          <div class="field">
+            <label class="field-label" for="set-radio-bw">BW (kHz)</label>
+            <input id="set-radio-bw" type="number" step="0.1" class="input mono" />
+          </div>
+          <div class="field">
+            <label class="field-label" for="set-radio-sf">SF (5–12)</label>
+            <input id="set-radio-sf" type="number" min="5" max="12" class="input mono" />
+          </div>
+          <div class="field">
+            <label class="field-label" for="set-radio-cr">CR (5–8)</label>
+            <input id="set-radio-cr" type="number" min="5" max="8" class="input mono" />
+          </div>
+        </div>
+
+        <div class="phy-strip" aria-label="Calculated LoRa PHY metrics">
+          <div class="phy-stat"><label>Symbol</label><span id="phy-symbol">—</span></div>
+          <div class="phy-stat"><label>Bitrate</label><span id="phy-bitrate">—</span></div>
+          <div class="phy-stat"><label>ToA (64B)</label><span id="phy-toa">—</span></div>
+          <div class="phy-stat"><label>Sensitivity</label><span id="phy-sens">—</span></div>
+        </div>
+
+        <div class="form-grid-4">
+          <div class="field" data-setting-field="tx">
+            <label class="field-label" for="set-tx">TX (dBm)</label>
+            <input id="set-tx" type="number" step="1" class="input mono" />
+          </div>
+          <div class="field" data-setting-field="af">
+            <label class="field-label" for="set-af">Airtime F.</label>
+            <input id="set-af" type="number" step="0.1" class="input mono" />
+          </div>
+          <div class="field" data-setting-field="int.thresh">
+            <label class="field-label" for="set-int-thresh">Int Thresh</label>
+            <input id="set-int-thresh" type="number" step="1" class="input mono" />
+          </div>
+          <div class="field" data-setting-field="agc.reset.interval">
+            <label class="field-label" for="set-agc-reset">AGC Reset (s)</label>
+            <input id="set-agc-reset" type="number" step="1" class="input mono" />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3. Routing & Timing -->
+    <div class="card">
+      <div class="card-header">
+        <h3 class="card-title">Repeater Routing &amp; Timing</h3>
+        <span class="badge">Live</span>
+      </div>
+      <div class="card-body">
+        <div class="form-grid-2">
+          <div class="field" data-setting-field="repeat">
+            <label class="field-label" for="set-repeat">Repeat Role (<code>repeat</code>)</label>
+            <select id="set-repeat" class="select">
+              <option value="on">on — Forward mesh packets</option>
+              <option value="off">off — Listen only</option>
+            </select>
+          </div>
+          <div class="field" data-setting-field="multi.acks">
+            <label class="field-label" for="set-multi-acks">Double ACKs (<code>multi.acks</code>)</label>
+            <select id="set-multi-acks" class="select">
+              <option value="0">0 — Standard single ACK</option>
+              <option value="1">1 — Double ACK optimization</option>
+            </select>
+          </div>
+          <div class="field" data-setting-field="flood.max">
+            <label class="field-label" for="set-flood-max">Max Flood Hops (<code>flood.max</code>)</label>
+            <input id="set-flood-max" type="number" min="1" max="64" class="input mono" />
+          </div>
+          <div class="field" data-setting-field="advert.interval">
+            <label class="field-label" for="set-advert-interval">Local Advert Interval (min)</label>
+            <input id="set-advert-interval" type="number" min="0" class="input mono" />
+          </div>
+          <div class="field" data-setting-field="flood.advert.interval">
+            <label class="field-label" for="set-flood-advert-interval">Flood Advert Interval (hrs)</label>
+            <input id="set-flood-advert-interval" type="number" min="0" class="input mono" />
+          </div>
+          <div class="field" data-setting-field="txdelay">
+            <label class="field-label" for="set-txdelay">TX Delay Factor (<code>txdelay</code>)</label>
+            <input id="set-txdelay" type="number" step="0.1" min="0" class="input mono" />
+          </div>
+          <div class="field form-span-2" data-setting-field="rxdelay">
+            <label class="field-label" for="set-rxdelay"><span>RX Delay Base (<code>rxdelay</code>)</span><span class="field-hint">0 disables; &gt;1 enables SNR-weighted delay</span></label>
+            <input id="set-rxdelay" type="number" step="0.1" min="0" class="input mono" />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4. Security, Access & Maintenance -->
+    <div class="card">
+      <div class="card-header">
+        <h3 class="card-title">Security, Access &amp; Maintenance</h3>
+        <span class="badge badge-rose">Admin</span>
+      </div>
+      <div class="card-body" style="display:flex;flex-direction:column;gap:12px;">
+        <div class="form-grid-2">
+          <div class="field" data-setting-field="guest.password">
+            <label class="field-label" for="set-guest-password">Guest Password</label>
+            <input id="set-guest-password" type="text" class="input mono" placeholder="guest" />
+          </div>
+          <div class="field" data-setting-field="allow.read.only">
+            <label class="field-label" for="set-allow-ro">Read-Only Guest Access</label>
+            <select id="set-allow-ro" class="select">
+              <option value="off">off</option>
+              <option value="on">on</option>
+            </select>
+          </div>
+          <div class="field form-span-2">
+            <label class="field-label" for="set-admin-password">Update Admin Password (<code>password</code>)</label>
+            <div class="field-row">
+              <input id="set-admin-password" type="password" class="input mono" placeholder="Enter new admin password" />
+              <button id="btn-set-admin-pw" type="button" class="btn btn-sm" data-requires-conn disabled>Update PW</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="danger-zone">
+          <div class="field-label" style="color:var(--rose);"><span>Maintenance &amp; Danger Zone</span></div>
+          <div class="flex-wrap-gap">
+            <button id="btn-clear-stats" type="button" class="btn btn-sm btn-warning" data-requires-conn disabled>Clear Stats</button>
+            <button id="btn-erase-log" type="button" class="btn btn-sm btn-warning" data-requires-conn disabled>Erase Flash Log</button>
+            <button id="btn-clkreboot" type="button" class="btn btn-sm btn-warning" data-requires-conn disabled>Clock Reset + Reboot</button>
+            <button id="btn-factory-erase" type="button" class="btn btn-sm btn-danger" data-requires-conn disabled>Factory Erase</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

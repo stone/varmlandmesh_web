@@ -11,6 +11,8 @@ Okänt ord? Se [ordlistan](../ordlista/).
 
 Instruktionerna bygger på [meshat.se](https://meshat.se/meshcore/satt-upp-egen-repeater/).
 
+Vill du se statistik, grafer, upprepade meddelanden och ändra inställningar direkt via USB i webbläsaren? Öppna [Repeater Dashboard](../repeater-dashboard/).
+
 {{% steps %}}
 
 ### Installera repeater-firmware

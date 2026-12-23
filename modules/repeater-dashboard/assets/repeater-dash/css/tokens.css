@@ -1,0 +1,183 @@
+/* MeshCore Repeater Command Center — Design Tokens */
+
+:root {
+  /* Dark NOC / RF Telemetry theme (default) */
+  --bg-page: #070b12;
+  --bg-surface: #0d1421;
+  --bg-surface-2: #121c2e;
+  --bg-surface-3: #18253d;
+  --bg-elevated: #152136;
+  --bg-glass: rgba(13, 20, 33, 0.86);
+  --bg-input: #0a101b;
+  --bg-code: #060a10;
+  --bg-hover: rgba(56, 189, 248, 0.08);
+  --bg-row-alt: rgba(255, 255, 255, 0.018);
+
+  --border-subtle: rgba(148, 163, 184, 0.12);
+  --border-default: rgba(56, 189, 248, 0.16);
+  --border-strong: rgba(56, 189, 248, 0.36);
+
+  --text-primary: #e2e8f0;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+  --text-inverse: #060a10;
+
+  --cyan: #22d3ee;
+  --cyan-dim: rgba(34, 211, 238, 0.14);
+  --emerald: #10b981;
+  --emerald-dim: rgba(16, 185, 129, 0.15);
+  --amber: #f59e0b;
+  --amber-dim: rgba(245, 158, 11, 0.16);
+  --violet: #a78bfa;
+  --violet-dim: rgba(167, 139, 250, 0.16);
+  --rose: #f43f5e;
+  --rose-dim: rgba(244, 63, 94, 0.16);
+  --blue: #3b82f6;
+  --blue-dim: rgba(59, 130, 246, 0.16);
+  --orange: #fb923c;
+  --orange-dim: rgba(251, 146, 60, 0.16);
+
+  --chart-grid: rgba(148, 163, 184, 0.11);
+  --chart-axis: #7a8da6;
+  --chart-bg: rgba(7, 11, 18, 0.45);
+  --chart-noise-fill: rgba(100, 116, 139, 0.2);
+
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.28);
+  --shadow-md: 0 10px 28px rgba(0, 0, 0, 0.38);
+  --shadow-lg: 0 20px 60px rgba(0, 0, 0, 0.55);
+  --glow-cyan: 0 0 0 1px rgba(34, 211, 238, 0.26), 0 0 24px rgba(34, 211, 238, 0.08);
+
+  --radius-xs: 6px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-pill: 999px;
+
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "JetBrains Mono", "Fira Code", "SFMono-Regular", Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+
+  --header-h: auto;
+  --transition: 150ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+[data-theme="light"] {
+  /* Daylight Field Mode */
+  --bg-page: #edf2f7;
+  --bg-surface: #ffffff;
+  --bg-surface-2: #f4f7fb;
+  --bg-surface-3: #e8eef6;
+  --bg-elevated: #ffffff;
+  --bg-glass: rgba(255, 255, 255, 0.92);
+  --bg-input: #f8fafc;
+  --bg-code: #0f172a;
+  --bg-hover: rgba(2, 132, 199, 0.08);
+  --bg-row-alt: rgba(15, 23, 42, 0.024);
+
+  --border-subtle: rgba(15, 23, 42, 0.1);
+  --border-default: rgba(15, 23, 42, 0.14);
+  --border-strong: rgba(2, 132, 199, 0.42);
+
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --text-inverse: #ffffff;
+
+  --cyan: #0284c7;
+  --cyan-dim: rgba(2, 132, 199, 0.12);
+  --emerald: #059669;
+  --emerald-dim: rgba(5, 150, 105, 0.12);
+  --amber: #d97706;
+  --amber-dim: rgba(217, 119, 6, 0.13);
+  --violet: #7c3aed;
+  --violet-dim: rgba(124, 58, 237, 0.12);
+  --rose: #e11d48;
+  --rose-dim: rgba(225, 29, 72, 0.12);
+  --blue: #2563eb;
+  --blue-dim: rgba(37, 99, 235, 0.12);
+  --orange: #ea580c;
+  --orange-dim: rgba(234, 88, 12, 0.12);
+
+  --chart-grid: rgba(15, 23, 42, 0.09);
+  --chart-axis: #475569;
+  --chart-bg: rgba(241, 245, 249, 0.72);
+  --chart-noise-fill: rgba(100, 116, 139, 0.16);
+
+  --shadow-sm: 0 2px 6px rgba(15, 23, 42, 0.07);
+  --shadow-md: 0 8px 24px rgba(15, 23, 42, 0.09);
+  --shadow-lg: 0 18px 48px rgba(15, 23, 42, 0.16);
+  --glow-cyan: 0 0 0 1px rgba(2, 132, 199, 0.25), 0 6px 20px rgba(2, 132, 199, 0.08);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background-color: var(--bg-page);
+  background-image:
+    radial-gradient(ellipse 80% 45% at 15% -5%, rgba(34, 211, 238, 0.07), transparent 60%),
+    radial-gradient(ellipse 70% 40% at 88% 0%, rgba(59, 130, 246, 0.06), transparent 60%);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+[data-theme="light"] body {
+  background-image:
+    radial-gradient(ellipse 80% 40% at 15% -5%, rgba(2, 132, 199, 0.06), transparent 60%),
+    radial-gradient(ellipse 70% 40% at 90% 0%, rgba(16, 185, 129, 0.05), transparent 60%);
+}
+
+a {
+  color: var(--cyan);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+button, input, select, textarea {
+  font: inherit;
+  color: inherit;
+}
+
+code, pre, .mono {
+  font-family: var(--font-mono);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.28);
+  border-radius: 99px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.45);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+}
+
+.hidden {
+  display: none !important;
+}
