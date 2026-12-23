@@ -1,2 +1,5 @@
 # MeshCore public key prefix in a test fixture (public data broadcast in adverts), not a secret.
 1071bf7f0534b98d6d91472bb1c0505538354b1d:collector/meshcore_test.go:generic-api-key:31
+
+# Well-known MeshCore #public channel key used for browser-side GRP_TXT decryption, not a private secret.
+b148ca4c35ced1a652270787fa5f4e7537264c80:modules/repeater-dashboard/assets/repeater-dash/js/aes128.js:generic-api-key:235
