@@ -1,0 +1,23 @@
+<section id="section-terminal" class="dash-section">
+  <div class="section-header">
+    <div class="section-title-group">
+      <h2 class="section-title">Interactive USB Serial Console</h2>
+      <span class="section-subtitle">Raw MeshCore CLI pass-through • Arrow Up/Down command history</span>
+    </div>
+    <div class="section-toolbar">
+      <button id="btn-term-hide-polls" class="btn btn-sm active">Hide Polls: ON</button>
+      <button id="btn-term-copy" class="btn btn-sm">Copy Log</button>
+      <button id="btn-term-clear" class="btn btn-sm btn-ghost">Clear</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <div id="terminal-chips" class="terminal-chips" aria-label="Quick CLI commands"></div>
+    <div id="terminal-output" class="terminal-output" role="log" aria-live="polite"></div>
+    <form id="terminal-form" class="terminal-input-bar">
+      <span class="terminal-prompt">&gt;</span>
+      <input id="terminal-input" type="text" class="input" placeholder="Type MeshCore CLI command (e.g. ver, stats-radio, get radio, help)…" autocomplete="off" />
+      <button type="submit" class="btn btn-primary btn-sm" data-requires-conn disabled>Send</button>
+    </form>
+  </div>
+</section>

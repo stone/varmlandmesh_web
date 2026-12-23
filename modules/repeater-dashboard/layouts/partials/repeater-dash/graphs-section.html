@@ -1,0 +1,139 @@
+<section id="section-graphs" class="dash-section">
+  <div class="section-header">
+    <div class="section-title-group">
+      <h2 class="section-title">RF Telemetry &amp; Analytics</h2>
+      <span class="section-subtitle">Interactive HiDPI charts — hover any point for exact telemetry</span>
+    </div>
+    <div class="section-toolbar">
+      <div class="segmented" id="window-selector" role="group" aria-label="Time window">
+        <button data-window="300">5m</button>
+        <button data-window="900" class="active">15m</button>
+        <button data-window="3600">1h</button>
+        <button data-window="0">All</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="charts-grid-2">
+    <!-- RF Signal & Noise Floor -->
+    <div class="card">
+      <div class="card-header">
+        <div>
+          <h3 class="card-title">RF Signal, Noise Floor &amp; SNR</h3>
+          <span class="card-subtitle">Left axis: dBm • Right axis: SNR (dB)</span>
+        </div>
+        <div class="chart-legend">
+          <span class="legend-chip" data-toggle-rf="rssi"><span class="dot" style="background:var(--cyan)"></span>RSSI</span>
+          <span class="legend-chip" data-toggle-rf="noise"><span class="dot" style="background:var(--text-muted)"></span>Noise</span>
+          <span class="legend-chip" data-toggle-rf="snr"><span class="dot" style="background:var(--emerald)"></span>SNR</span>
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="chart-wrap"><canvas id="chart-rf" class="chart-canvas"></canvas></div>
+      </div>
+    </div>
+
+    <!-- Packet Traffic & Errors -->
+    <div class="card">
+      <div class="card-header">
+        <div>
+          <h3 class="card-title">Packet Traffic &amp; RX Errors</h3>
+          <span class="card-subtitle">Flood vs Direct routing counters</span>
+        </div>
+        <div class="flex-wrap-gap">
+          <div class="segmented" id="pkt-mode-selector">
+            <button data-mode="rate" class="active">Rate/poll</button>
+            <button data-mode="cumulative">Cumulative</button>
+          </div>
+          <div class="chart-legend">
+            <span class="legend-chip" data-toggle-pkt="flood_rx"><span class="dot" style="background:var(--cyan)"></span>F-RX</span>
+            <span class="legend-chip" data-toggle-pkt="direct_rx"><span class="dot" style="background:var(--blue)"></span>D-RX</span>
+            <span class="legend-chip" data-toggle-pkt="flood_tx"><span class="dot" style="background:var(--emerald)"></span>F-TX</span>
+            <span class="legend-chip" data-toggle-pkt="direct_tx"><span class="dot" style="background:var(--amber)"></span>D-TX</span>
+            <span class="legend-chip" data-toggle-pkt="errors"><span class="dot" style="background:var(--rose)"></span>Err</span>
+          </div>
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="chart-wrap"><canvas id="chart-packets" class="chart-canvas"></canvas></div>
+      </div>
+    </div>
+
+    <!-- Airtime & Duty Cycle -->
+    <div class="card">
+      <div class="card-header">
+        <div>
+          <h3 class="card-title">Airtime Utilization &amp; TX Duty Cycle</h3>
+          <span class="card-subtitle">Stacked Δ RX/TX seconds with 1% / 10% EU limits</span>
+        </div>
+        <div class="chart-legend">
+          <span class="legend-chip"><span class="dot" style="background:var(--blue)"></span>RX Air</span>
+          <span class="legend-chip"><span class="dot" style="background:var(--amber)"></span>TX Air</span>
+          <span class="legend-chip"><span class="dot" style="background:var(--rose)"></span>Duty %</span>
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="chart-wrap"><canvas id="chart-airtime" class="chart-canvas"></canvas></div>
+      </div>
+    </div>
+
+    <!-- Power & System Health -->
+    <div class="card">
+      <div class="card-header">
+        <div>
+          <h3 class="card-title">Battery Voltage, Queue &amp; Error Events</h3>
+          <span class="card-subtitle">Vertical rose markers indicate latched error flag changes</span>
+        </div>
+        <div class="chart-legend">
+          <span class="legend-chip"><span class="dot" style="background:var(--emerald)"></span>Batt (V)</span>
+          <span class="legend-chip"><span class="dot" style="background:var(--violet)"></span>Queue</span>
+          <span class="legend-chip"><span class="dot" style="background:var(--rose)"></span>Error</span>
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="chart-wrap"><canvas id="chart-power" class="chart-canvas"></canvas></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="charts-grid-breakdown">
+    <!-- Link Quality Constellation -->
+    <div class="card">
+      <div class="card-header">
+        <div>
+          <h3 class="card-title">RSSI vs SNR Link Constellation</h3>
+          <span class="card-subtitle">Colored by payload type • outlined dots = repeated packets</span>
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="chart-wrap compact"><canvas id="chart-scatter" class="chart-canvas"></canvas></div>
+      </div>
+    </div>
+
+    <!-- Payload Type Breakdown -->
+    <div class="card">
+      <div class="card-header">
+        <div>
+          <h3 class="card-title">Payload Type Mix</h3>
+          <span class="card-subtitle">Captured session distribution</span>
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="chart-wrap compact"><canvas id="chart-donut" class="chart-canvas"></canvas></div>
+      </div>
+    </div>
+
+    <!-- Hop Count Distribution -->
+    <div class="card">
+      <div class="card-header">
+        <div>
+          <h3 class="card-title">Hop Count Histogram</h3>
+          <span class="card-subtitle">From decoded RAW path lengths</span>
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="chart-wrap compact"><canvas id="chart-hops" class="chart-canvas"></canvas></div>
+      </div>
+    </div>
+  </div>
+</section>

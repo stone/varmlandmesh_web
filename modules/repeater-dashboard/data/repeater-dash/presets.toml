@@ -1,0 +1,87 @@
+[[preset]]
+id = "se-varmland"
+label = "SE / Värmland Narrow"
+region = "Europe"
+freq = 869.618
+bw = 62.5
+sf = 8
+cr = 8
+tx = 22
+note = "Värmland Mesh standard 869.618 MHz EU/UK Narrow preset"
+
+[[preset]]
+id = "eu-narrow"
+label = "EU/UK Narrow"
+region = "Europe"
+freq = 869.525
+bw = 62.5
+sf = 8
+cr = 8
+tx = 22
+note = "Standard EU/UK 869.525 MHz narrow preset"
+
+[[preset]]
+id = "eu-long"
+label = "EU/UK Long Range"
+region = "Europe"
+freq = 869.525
+bw = 250
+sf = 11
+cr = 5
+tx = 22
+note = "Wider bandwidth, higher spreading factor"
+
+[[preset]]
+id = "us-rec"
+label = "US/CA Recommended"
+region = "North America"
+freq = 910.525
+bw = 62.5
+sf = 7
+cr = 5
+tx = 22
+note = "Recommended US/CA MeshCore preset"
+
+[[preset]]
+id = "us-long"
+label = "US/CA Long Range"
+region = "North America"
+freq = 910.525
+bw = 250
+sf = 11
+cr = 5
+tx = 22
+note = "Long-range US/CA profile"
+
+[[preset]]
+id = "au-narrow"
+label = "AU/NZ Narrow"
+region = "Oceania"
+freq = 915.800
+bw = 62.5
+sf = 8
+cr = 8
+tx = 22
+note = "Australia / New Zealand narrow preset"
+
+[[preset]]
+id = "au-std"
+label = "AU/NZ Standard"
+region = "Oceania"
+freq = 915.800
+bw = 250
+sf = 11
+cr = 5
+tx = 22
+note = "Australia / New Zealand standard preset"
+
+[[preset]]
+id = "cz-eu"
+label = "Czech/EU 869.4325"
+region = "Europe"
+freq = 869.4325
+bw = 62.5
+sf = 7
+cr = 5
+tx = 22
+note = "Czech / Central EU community preset"

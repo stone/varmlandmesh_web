@@ -1,0 +1,83 @@
+<section id="section-packets" class="dash-section">
+  <div class="section-header">
+    <div class="section-title-group">
+      <h2 class="section-title">Repeated Messages &amp; Live Packet Inspector</h2>
+      <div class="flex-wrap-gap">
+        <span class="badge" id="pkt-stat-total">0 total</span>
+        <span class="badge badge-emerald" id="pkt-stat-repeated">0 repeated</span>
+        <span class="badge badge-violet" id="pkt-stat-adverts">0 adverts</span>
+        <span class="badge badge-amber" id="pkt-stat-msgs">0 decoded msgs</span>
+      </div>
+    </div>
+    <div class="section-toolbar">
+      <button id="btn-pkt-keys" class="btn btn-sm">Channel Keys (#public)</button>
+      <button id="btn-pkt-pause" class="btn btn-sm">Pause</button>
+      <button id="btn-export-packets" class="btn btn-sm">Export CSV</button>
+      <button id="btn-pkt-clear" class="btn btn-sm btn-ghost">Clear</button>
+    </div>
+  </div>
+
+  <div class="packet-split">
+    <div class="card">
+      <div class="filter-bar">
+        <select id="pkt-filter-dir" class="select select-sm">
+          <option value="all">Dir: All</option>
+          <option value="repeated">Repeated Only</option>
+          <option value="rx">RX Only</option>
+          <option value="tx">TX Only</option>
+        </select>
+        <select id="pkt-filter-type" class="select select-sm">
+          <option value="all">Type: All</option>
+          <option value="ADVERT">ADVERT</option>
+          <option value="GRP_TXT">GRP_TXT</option>
+          <option value="TXT_MSG">TXT_MSG</option>
+          <option value="ACK">ACK</option>
+          <option value="TRACE">TRACE</option>
+          <option value="PATH">PATH</option>
+          <option value="REQ">REQ</option>
+          <option value="RESPONSE">RESPONSE</option>
+          <option value="CONTROL">CONTROL</option>
+        </select>
+        <select id="pkt-filter-route" class="select select-sm">
+          <option value="all">Route: All</option>
+          <option value="F">Flood (F)</option>
+          <option value="D">Direct (D)</option>
+          <option value="TF">Transport Flood</option>
+          <option value="TD">Transport Direct</option>
+        </select>
+        <input id="pkt-filter-search" type="search" class="input input-sm search-input" placeholder="Search node name, message, hop, hex…" />
+      </div>
+
+      <div class="card-body flush">
+        <div class="table-scroll">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Time</th>
+                <th>Dir</th>
+                <th>Type / Route</th>
+                <th>Hops</th>
+                <th>RSSI / SNR</th>
+                <th>Len</th>
+                <th>Decoded Summary</th>
+              </tr>
+            </thead>
+            <tbody id="packets-tbody">
+              <tr><td colspan="7" class="empty-state">No live packets captured yet. Enable packet logging on your repeater or start Demo Mode.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <aside class="inspector-pane" aria-label="Selected packet inspector">
+      <div class="card-header">
+        <h3 class="card-title">Deep Frame Inspector</h3>
+        <span class="card-subtitle">Headers, payload &amp; hex dump</span>
+      </div>
+      <div id="inspector-body" class="inspector-body">
+        <div class="empty-state">Click any packet row to inspect decoded MeshCore headers, hop path, payload fields, and raw hex dump.</div>
+      </div>
+    </aside>
+  </div>
+</section>

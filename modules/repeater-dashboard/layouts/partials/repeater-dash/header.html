@@ -1,0 +1,70 @@
+<header class="app-header">
+  <div class="header-main">
+    <div class="brand-group">
+      <img src="{{ "repeater-dash/favicon.svg" | relURL }}" alt="MeshCore Repeater" class="brand-logo" />
+      <div class="brand-titles">
+        <h1 class="brand-title">
+          <span>MeshCore Repeater Command Center</span>
+          <span class="badge badge-cyan" id="id-name">No Repeater</span>
+          <span class="badge" id="id-repeat-badge">REPEAT: —</span>
+        </h1>
+        <div class="node-identity-strip">
+          <span class="badge mono" id="id-fw">FW —</span>
+          <span class="badge mono" id="id-board">Board —</span>
+          <span class="badge mono" id="id-pubkey">Key —</span>
+          <span class="badge">
+            <span id="conn-dot" class="status-dot"></span>
+            <span id="conn-label">Disconnected</span>
+          </span>
+        </div>
+      </div>
+    </div>
+
+    <div class="header-controls">
+      {{ if not .IsHome }}
+      <a href="{{ site.Home.RelPermalink }}" class="btn btn-sm btn-ghost">← {{ site.Title }}</a>
+      {{ end }}
+      <select id="baud-select" class="select select-sm" title="USB Serial Baud Rate">
+        <option value="115200" selected>115200 baud</option>
+        <option value="57600">57600 baud</option>
+        <option value="9600">9600 baud</option>
+      </select>
+      <button id="btn-connect" class="btn btn-primary">Connect USB</button>
+      <button id="btn-demo" class="btn btn-demo">Demo Mode</button>
+      <button id="btn-disconnect" class="btn btn-danger hidden">Disconnect</button>
+      <select id="poll-select" class="select select-sm" title="Telemetry Poll Interval">
+        <option value="2000">Poll: 2s</option>
+        <option value="5000" selected>Poll: 5s</option>
+        <option value="10000">Poll: 10s</option>
+        <option value="30000">Poll: 30s</option>
+        <option value="0">Poll: Manual</option>
+      </select>
+      <button id="btn-export-session" class="btn btn-sm" title="Download full telemetry JSON">Export JSON</button>
+      <button id="btn-theme" class="btn btn-sm" title="Toggle Dark NOC / Daylight mode">Daylight</button>
+      <button id="btn-help" class="btn btn-sm btn-ghost" title="USB Serial & Linux permissions help">?</button>
+    </div>
+  </div>
+
+  <div class="header-subbar">
+    <nav class="nav-tabs" aria-label="Dashboard sections">
+      <button class="nav-tab active" data-view="all">All Panels</button>
+      <button class="nav-tab" data-view="overview">Overview</button>
+      <button class="nav-tab" data-view="graphs">RF &amp; Graphs</button>
+      <button class="nav-tab" data-view="packets">Packets</button>
+      <button class="nav-tab" data-view="neighbors">Neighbors</button>
+      <button class="nav-tab" data-view="settings">Settings</button>
+      <button class="nav-tab" data-view="terminal">Terminal</button>
+    </nav>
+
+    <div class="quick-actions">
+      <button id="qa-poll-now" class="btn btn-sm" data-requires-conn disabled>Poll Now</button>
+      <button id="qa-advert" class="btn btn-sm" data-requires-conn disabled>Flood Advert</button>
+      <button id="qa-zerohop" class="btn btn-sm" data-requires-conn disabled>0-Hop Advert</button>
+      <button id="qa-discover" class="btn btn-sm" data-requires-conn disabled>Discover</button>
+      <button id="qa-log-toggle" class="btn btn-sm active" data-requires-conn disabled>Log: ON</button>
+      <button id="qa-dump-log" class="btn btn-sm" data-requires-conn disabled>Dump Log</button>
+      <button id="qa-sync-clock" class="btn btn-sm" data-requires-conn disabled>Sync Clock</button>
+      <button id="qa-reboot" class="btn btn-sm btn-warning" data-requires-conn disabled>Reboot</button>
+    </div>
+  </div>
+</header>

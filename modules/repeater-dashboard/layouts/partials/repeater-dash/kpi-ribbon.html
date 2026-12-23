@@ -1,0 +1,114 @@
+<section id="section-overview" class="dash-section">
+  <div class="section-header">
+    <div class="section-title-group">
+      <h2 class="section-title">Live Repeater Overview</h2>
+      <span class="section-subtitle">Real-time core, RF, airtime, packet, and repeat telemetry</span>
+    </div>
+  </div>
+
+  <div class="kpi-grid">
+    <!-- 1. Battery & Power -->
+    <div class="kpi-card" style="--kpi-accent: var(--emerald);">
+      <div class="kpi-top">
+        <span class="kpi-label">Battery &amp; Power</span>
+        <span class="badge" id="kpi-bat-state">Offline</span>
+      </div>
+      <div class="kpi-main">
+        <div><span class="kpi-value" id="kpi-bat-val">—</span></div>
+        <span class="badge badge-emerald mono" id="kpi-bat-pct">—</span>
+      </div>
+      <div class="progress-track"><div class="progress-fill" id="kpi-bat-bar" style="width:0%"></div></div>
+      <div class="kpi-meta"><span class="mono" id="kpi-bat-mv">—</span><span>1S Li-Ion curve</span></div>
+      <canvas class="kpi-spark" id="spark-bat"></canvas>
+    </div>
+
+    <!-- 2. RF Signal & Noise Margin -->
+    <div class="kpi-card" style="--kpi-accent: var(--cyan);">
+      <div class="kpi-top">
+        <span class="kpi-label">RF Signal &amp; SNR</span>
+        <div class="signal-bars" id="kpi-rf-bars"><span></span><span></span><span></span><span></span></div>
+      </div>
+      <div class="kpi-main">
+        <div><span class="kpi-value" id="kpi-rf-val">—</span><span class="kpi-unit">dB SNR</span></div>
+        <span class="mono text-cyan" id="kpi-rf-rssi">—</span>
+      </div>
+      <div class="kpi-meta"><span class="mono" id="kpi-rf-nf">—</span><span class="mono" id="kpi-rf-margin">—</span></div>
+      <canvas class="kpi-spark" id="spark-rf"></canvas>
+    </div>
+
+    <!-- 3. Packet Throughput -->
+    <div class="kpi-card" style="--kpi-accent: var(--blue);">
+      <div class="kpi-top">
+        <span class="kpi-label">Packet Throughput</span>
+        <span class="badge badge-blue mono" id="kpi-pkt-rate">—</span>
+      </div>
+      <div class="kpi-main">
+        <div><span class="kpi-value" id="kpi-pkt-val">—</span><span class="kpi-unit">total</span></div>
+      </div>
+      <div class="kpi-meta"><span class="mono" id="kpi-pkt-rx">—</span><span class="mono" id="kpi-pkt-tx">—</span></div>
+      <canvas class="kpi-spark" id="spark-pkt"></canvas>
+    </div>
+
+    <!-- 4. Airtime & Duty Cycle -->
+    <div class="kpi-card" style="--kpi-accent: var(--amber);">
+      <div class="kpi-top">
+        <span class="kpi-label">TX Duty Cycle</span>
+        <span class="badge" id="kpi-air-badge">—</span>
+      </div>
+      <div class="kpi-main">
+        <div><span class="kpi-value" id="kpi-air-val">—</span><span class="kpi-unit">%</span></div>
+      </div>
+      <div class="kpi-meta"><span class="mono" id="kpi-air-tx">—</span><span class="mono" id="kpi-air-rx">—</span></div>
+      <canvas class="kpi-spark" id="spark-air"></canvas>
+    </div>
+
+    <!-- 5. Reliability & Error Flags -->
+    <div class="kpi-card" style="--kpi-accent: var(--rose);">
+      <div class="kpi-top">
+        <span class="kpi-label">RX Errors &amp; Flags</span>
+        <span class="mono muted" id="kpi-err-queue">Queue —</span>
+      </div>
+      <div class="kpi-main">
+        <div><span class="kpi-value" id="kpi-err-val">—</span><span class="kpi-unit">% err</span></div>
+        <span class="mono secondary" id="kpi-err-count">—</span>
+      </div>
+      <div class="flex-wrap-gap" id="kpi-err-flags"><span class="badge">Offline</span></div>
+    </div>
+
+    <!-- 6. Uptime & Clock -->
+    <div class="kpi-card" style="--kpi-accent: var(--violet);">
+      <div class="kpi-top">
+        <span class="kpi-label">Uptime &amp; RTC</span>
+        <span class="badge badge-violet" id="kpi-up-neighbors">0 neighbors</span>
+      </div>
+      <div class="kpi-main">
+        <div><span class="kpi-value" id="kpi-up-val">—</span></div>
+      </div>
+      <div class="kpi-meta"><span class="mono" id="kpi-up-clock">Clock —</span></div>
+    </div>
+
+    <!-- 7. Active Radio Profile -->
+    <div class="kpi-card" style="--kpi-accent: var(--cyan);">
+      <div class="kpi-top">
+        <span class="kpi-label">Active LoRa Profile</span>
+        <span class="badge badge-cyan mono" id="kpi-rad-tx">TX —</span>
+      </div>
+      <div class="kpi-main">
+        <div><span class="kpi-value" id="kpi-rad-val">—</span><span class="kpi-unit">MHz</span></div>
+      </div>
+      <div class="kpi-meta"><span class="mono" id="kpi-rad-meta">—</span><span class="mono" id="kpi-rad-phy">—</span></div>
+    </div>
+
+    <!-- 8. Repeated Messages -->
+    <div class="kpi-card" style="--kpi-accent: var(--emerald);">
+      <div class="kpi-top">
+        <span class="kpi-label">Repeated Activity</span>
+        <span class="badge badge-emerald" id="kpi-rep-cap">0 captured</span>
+      </div>
+      <div class="kpi-main">
+        <div><span class="kpi-value" id="kpi-rep-val">0</span><span class="kpi-unit">repeated</span></div>
+      </div>
+      <div class="kpi-meta"><span id="kpi-rep-msg">0 msgs • 0 adverts</span></div>
+    </div>
+  </div>
+</section>

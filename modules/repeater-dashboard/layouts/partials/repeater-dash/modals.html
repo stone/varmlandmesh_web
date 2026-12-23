@@ -1,0 +1,83 @@
+<!-- Confirmation Modal -->
+<div id="modal-confirm" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+  <div class="modal">
+    <div class="modal-header">
+      <h3 class="modal-title" id="confirm-title">Confirm Action</h3>
+      <button class="btn btn-sm btn-ghost" data-close-modal="modal-confirm">✕</button>
+    </div>
+    <div class="modal-body">
+      <p id="confirm-message" style="margin:0;"></p>
+    </div>
+    <div class="modal-footer">
+      <button class="btn btn-sm" data-close-modal="modal-confirm">Cancel</button>
+      <button class="btn btn-sm btn-warning" id="confirm-ok-btn">Confirm</button>
+    </div>
+  </div>
+</div>
+
+<!-- Channel Keys Manager Modal -->
+<div id="modal-keys" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+  <div class="modal">
+    <div class="modal-header">
+      <h3 class="modal-title">Channel Decryption Keys (AES-128-ECB)</h3>
+      <button class="btn btn-sm btn-ghost" data-close-modal="modal-keys">✕</button>
+    </div>
+    <div class="modal-body">
+      <p class="secondary" style="margin:0;font-size:12px;">
+        Add 16-byte Base64 or 32-char hex MeshCore channel secrets to decrypt repeated <code>GRP_TXT</code> messages locally in your browser. Keys are stored only in <code>localStorage</code>.
+      </p>
+      <div id="channel-keys-list" style="display:flex;flex-direction:column;gap:8px;"></div>
+      <form id="form-add-key" style="display:flex;flex-direction:column;gap:8px;padding-top:8px;border-top:1px solid var(--border-subtle);">
+        <div class="form-grid-2">
+          <div class="field">
+            <label class="field-label" for="new-key-name">Channel Name</label>
+            <input id="new-key-name" type="text" class="input" placeholder="#local" required />
+          </div>
+          <div class="field">
+            <label class="field-label" for="new-key-secret">16-byte Secret (Base64 or Hex)</label>
+            <input id="new-key-secret" type="text" class="input mono" placeholder="izOH6cXN6mrJ5e26oRXNcg==" required />
+          </div>
+        </div>
+        <div>
+          <button type="submit" class="btn btn-primary btn-sm">Add Channel Key</button>
+        </div>
+      </form>
+    </div>
+    <div class="modal-footer">
+      <button class="btn btn-sm" data-close-modal="modal-keys">Close</button>
+    </div>
+  </div>
+</div>
+
+<!-- USB Help Modal -->
+<div id="modal-help" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+  <div class="modal">
+    <div class="modal-header">
+      <h3 class="modal-title">USB Serial Connection Guide</h3>
+      <button class="btn btn-sm btn-ghost" data-close-modal="modal-help">✕</button>
+    </div>
+    <div class="modal-body">
+      <p style="margin:0;">This dashboard communicates directly with your MeshCore Repeater over USB using the browser <strong>Web Serial API</strong> (<code>115200 8N1</code> default) — no local daemon or server is required.</p>
+      <div class="field">
+        <span class="field-label">Supported Browsers</span>
+        <span class="secondary">Google Chrome, Microsoft Edge, Brave, Opera, or any Chromium-based browser on desktop. (HTTPS or <code>http://localhost</code> required.)</span>
+      </div>
+      <div class="field">
+        <span class="field-label">Linux Serial Port Permissions</span>
+        <pre class="hex-dump"># Check detected USB serial ports
+ls -l /dev/ttyACM* /dev/ttyUSB*
+
+# Add your user to the dialout (or uucp on Arch) group
+sudo usermod -aG dialout $USER
+# Then log out and back in</pre>
+      </div>
+      <div class="field">
+        <span class="field-label">No Packet Lines Appearing?</span>
+        <span class="secondary">Live <code>RX, len=...</code> / <code>TX, len=...</code> / <code>RAW:</code> lines require repeater firmware built with packet logging enabled (<code>-D MESH_PACKET_LOGGING=1</code>). Stats, settings, neighbors, and CLI commands work on all standard repeater builds.</span>
+      </div>
+    </div>
+    <div class="modal-footer">
+      <button class="btn btn-sm btn-primary" data-close-modal="modal-help">Got it</button>
+    </div>
+  </div>
+</div>

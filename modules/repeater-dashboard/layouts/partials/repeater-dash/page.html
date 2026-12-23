@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="{{ site.Language.Lang | default "en" }}" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{{ if .Title }}{{ .Title }}{{ else }}{{ site.Title }}{{ end }}</title>
+  <meta name="description" content="{{ .Description | default site.Params.description | default "USB Web Serial dashboard for MeshCore Repeaters." }}" />
+  <link rel="icon" type="image/svg+xml" href="{{ "repeater-dash/favicon.svg" | relURL }}" />
+
+  {{- $css := slice
+    (resources.Get "repeater-dash/css/tokens.css")
+    (resources.Get "repeater-dash/css/layout.css")
+    (resources.Get "repeater-dash/css/components.css")
+    | resources.Concat "repeater-dash/bundle.css"
+    | resources.Minify
+    | resources.Fingerprint
+  -}}
+  <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}" />
+</head>
+<body>
+  {{ partial "repeater-dash/header.html" . }}
+
+  <div id="status-banner" class="status-banner"></div>
+
+  <main id="app-main" class="app-main" data-view="all">
+    {{ partial "repeater-dash/kpi-ribbon.html" . }}
+    {{ partial "repeater-dash/graphs-section.html" . }}
+    {{ partial "repeater-dash/packet-inspector.html" . }}
+    {{ partial "repeater-dash/neighbors-section.html" . }}
+    {{ partial "repeater-dash/settings-section.html" . }}
+    {{ partial "repeater-dash/terminal-section.html" . }}
+  </main>
+
+  <footer class="app-footer">
+    <span><strong>MeshCore Repeater Command Center</strong>{{ with site.Params.version }} • v{{ . }}{{ end }} • Built with Hugo Static Site Generator</span>
+    <span>Direct browser-to-USB Web Serial API (no backend, zero external requests)</span>
+  </footer>
+
+  <div id="chart-tooltip" class="chart-tooltip hidden" role="tooltip"></div>
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  {{ partial "repeater-dash/modals.html" . }}
+
+  {{- $rdData := index hugo.Data "repeater-dash" -}}
+  <script id="data-presets" type="application/json">{{ $rdData.presets.preset | jsonify | safeJS }}</script>
+  <script id="data-commands" type="application/json">{{ $rdData.commands.cmd | jsonify | safeJS }}</script>
+
+  {{- $js := slice
+    (resources.Get "repeater-dash/js/utils.js")
+    (resources.Get "repeater-dash/js/aes128.js")
+    (resources.Get "repeater-dash/js/packet-decoder.js")
+    (resources.Get "repeater-dash/js/serial-client.js")
+    (resources.Get "repeater-dash/js/simulator.js")
+    (resources.Get "repeater-dash/js/charts.js")
+    (resources.Get "repeater-dash/js/app.js")
+    | resources.Concat "repeater-dash/bundle.js"
+    | resources.Fingerprint
+  -}}
+  <script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
+</body>
+</html>
