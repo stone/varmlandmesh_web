@@ -15,13 +15,19 @@ Köp en radio för **868 MHz**.
 Versioner för 915 MHz fungerar inte i Sverige.
 Versioner för 433 MHz har begränsningar i Sverige så det rekommenderas inte och kommer inte funka att flasha för 868MHz.
 
-Vanliga val:
+Vanliga val (ca 350–1 500 kr beroende på skal, batteri och GPS):
 
-- Heltec V3 eller V4: billig, bra att börja med.
-- Seeed T1000-E: liten, med batteri och GPS.
-- RAK4631 (WisBlock): drar lite ström, bra för solcell.
-- Heltec T114: liten och strömsnål.
-- LilyGO T-Deck: har tangentbord och skärm, ingen telefon behövs.
+- **Enklast att börja med (färdig i skal):** *Seeed T1000-E* — liten, vattentålig, inbyggt batteri, antenn och GPS. Ingen montering behövs.
+- **Billigast att testa med:** *Heltec V3 eller V4* eller *XIAO ESP32-S3 & Wio-SX1262 Kit* — kompakta och prisvärda, kräver oftast separat skal och batteri (ESP32 drar mer ström än nRF52).
+- **Strömsnål:** *Heltec T114* (liten, skärm), *XIAO nRF52840 & Wio-SX1262 Kit* (mycket kompakt, bra för solcell/repeater) eller *RAK4631 (WisBlock)* (modulär, bra för solcell/repeater).
+- **Fristående utan telefon:** *LilyGO T-Deck* — har skärm och tangentbord.
+
+Att tänka på vid köp:
+
+- Kontrollera att radion är för **868 MHz (EU868)**.
+- Kolla om **skal, batteri och antenn** ingår eller behöver köpas till.
+- Se vilken **antennkontakt** kortet har (**SMA** eller **IPEX/U.FL**) om du vill byta antenn.
+- Radiorna finns hos svenska och europeiska elektronik- och radiobutiker, eller direkt från tillverkarna.
 
 > [!WARNING] Viktigt
 > Skruva på antennen innan radion får ström.
@@ -58,6 +64,9 @@ Ge din nod ett namn i appen.
 Skicka sedan en **advert**.
 Då ser andra noder i närheten att du finns.
 
+- **Zero-hop advert:** når bara noder som hör din radio direkt.
+- **Flood advert:** skickas vidare av repeatrar i nätet. Använd den sparsamt så bandet inte blir fullt.
+
 ### Skicka ditt första meddelande
 
 Gå med i kanalen `{{< radio "channel" >}}`:
@@ -81,6 +90,21 @@ Skriv hej i kanalen. Du kan också skriva i kanalen **Public**.
 Får du inget svar? Fråga på [Discord]({{< radio "discord" >}}).
 
 {{% /steps %}}
+
+## Så använder du nätet
+
+### Direktmeddelanden, kanaler och Room servers
+
+- **Direktmeddelanden (DM):** går mellan två kontakter och får en kvittens när de kommit fram. Har ett DM slutat nå fram efter att någon flyttat sin nod kan du välja **Reset path** på kontakten i appen så letar radion en ny väg.
+- **Kanaler (`Public`, `{{< radio "channel" >}}`, `#test`, `#bot`):** gruppchattar utan leveranskvittens. I `#bot` kan du skicka `Ping` för att testa och få svar om en bot finns inom räckvidd.
+- **Room servers:** fasta noder som fungerar som en gemensam anslagstavla eller chattrum där meddelanden sparas så att andra kan läsa dem senare.
+
+### Kryptering och integritet
+
+- **Direktmeddelanden** är krypterade mellan avsändare och mottagare.
+- **`Public` och hashtag-kanaler** (till exempel `{{< radio "channel" >}}`) ska ses som öppna — nyckeln härleds ur kanalnamnet så vem som helst kan gå med och läsa.
+- **Position:** väljer du att skicka GPS-position i din advert syns den publikt på kartor via MQTT. Vill du inte visa exakt var du bor kan du lämna positionen av eller flytta den några hundra meter.
+- **Säkerhetskopiera din nyckel:** exportera och spara din privata nyckel i appen. Behöver du någon gång byta radio, byta telefon eller radera minnet med *Erase Flash* kan du då få tillbaka samma identitet.
 
 ## Få bättre räckvidd
 

@@ -23,26 +23,32 @@ menu:
     - name: Repeater
       pageRef: /repeater
       weight: 2
-    - name: Dashboard
+    - name: Repeater Dashboard
       pageRef: /repeater-dashboard
       weight: 3
     - name: Karta
       pageRef: /karta
       weight: 4
+    - name: Ordlista
+      pageRef: /ordlista
+      weight: 5
     - name: Länkar
       pageRef: /lankar
-      weight: 5
-    - name: Sök
       weight: 6
+    - name: SK4AV
+      url: https://sk4av.se/
+      weight: 7
+    - name: Sök
+      weight: 8
       params:
         type: search
     - name: Discord
-      weight: 7
+      weight: 9
       url: https://discord.com/invite/gchSzHkPGG
       params:
         icon: discord
     - name: GitHub
-      weight: 8
+      weight: 10
       url: https://github.com/stone/varmlandmesh_web
       params:
         icon: github
@@ -54,11 +60,18 @@ params:
     center: [59.6, 13.2]
     zoom: 6
   description: Ett MeshCore-nät för Värmland. Textmeddelanden över radio, utan mobilnät och internet.
+  images:
+    - /images/og.png
   navbar:
     displayTitle: true
-    displayLogo: false
+    displayLogo: true
+    logo:
+      path: images/logo-icon.png
+      dark: images/logo-icon-dark.png
+      width: 50
+      height: 24
   footer:
-    displayCopyright: false
+    displayCopyright: true
     displayPoweredBy: true
   theme:
     default: dark

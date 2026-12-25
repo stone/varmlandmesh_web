@@ -1,6 +1,6 @@
 ---
 title: Flasha firmware
-description: Så installerar du MeshCore på din radio från Windows eller Linux.
+description: Så installerar du MeshCore på din radio från Windows, macOS eller Linux.
 ---
 
 Firmware är programmet som körs i radion.
@@ -32,6 +32,14 @@ Syns ingen port? Installera en drivrutin och anslut radion igen:
 
 - **Heltec V3**: [CP210x-drivrutin från Silicon Labs](https://www.silabs.com/developer-tools/usb-to-uart-bridge-vcp-drivers)
 - Radio med chippet CH340 eller CH9102: [CH34x-drivrutin från WCH](https://www.wch-ic.com/downloads/CH341SER_EXE.html)
+
+{{< /tab >}}
+{{< tab name="macOS" >}}
+
+Oftast fungerar det direkt i Chrome eller Edge.
+
+- **ESP32-kort (t.ex. Heltec V3):** syns ingen port i flashern? Installera [CP210x-drivrutin från Silicon Labs](https://www.silabs.com/developer-tools/usb-to-uart-bridge-vcp-drivers) eller [CH34x-drivrutin från WCH](https://www.wch-ic.com/downloads/CH341SER_EXE.html) och godkänn den under **Systeminställningar → Integritet och säkerhet**.
+- **nRF52-enheter (RAK4631, XIAO nRF52840, Seeed T1000-E, Heltec T114):** ingen serieportsdrivrutin behövs. De dyker upp som en vanlig USB-disk i DFU-läge.
 
 {{< /tab >}}
 {{< tab name="Linux" >}}
@@ -72,14 +80,26 @@ Gå till [flasher.meshcore.io](https://flasher.meshcore.io) i Chrome eller Edge.
 Välj din radio i listan.
 Välj sedan firmware:
 
-- **Companion (BLE)**: för en radio du använder med appen i telefonen. Välj den här om du är ny.
+- **Companion (BLE)**: för en radio du använder med appen i telefonen via Bluetooth. Välj den här om du är ny.
+- **Companion (USB)**: för en radio du kopplar med USB-kabel till en dator eller webbklient.
 - **Repeater**: för en radio som ska stå fast och skicka vidare meddelanden. Se [Sätt upp en repeater](../repeater/).
+- **Room Server**: för en fast nod som fungerar som gemensam anslagstavla/chattrum.
 
 ### Anslut och flasha
 
+**ESP32-enheter (t.ex. Heltec V3/V4, LilyGO T-Deck):**
 Klicka på **Flash** och välj radions port i rutan som dyker upp.
 Vänta tills det står att det är klart.
 Koppla inte ur kabeln under tiden.
+
+**nRF52-enheter (t.ex. RAK4631, XIAO nRF52840, Seeed T1000-E, Heltec T114):**
+Välj att ladda ner `.uf2`-filen i flashern.
+Sätt radion i DFU-läge så att den dyker upp som en USB-disk på datorn:
+
+- **RAK4631, XIAO nRF52840 och Heltec T114:** dubbeltryck snabbt på reset-knappen.
+- **Seeed T1000-E:** håll in knappen och anslut/ta loss magnetkabeln två gånger snabbt.
+
+Kopiera sedan `.uf2`-filen till USB-disken. Radion startar om automatiskt när den är klar.
 
 {{% /steps %}}
 
@@ -114,7 +134,13 @@ Håll in trackballen och slå på radion.
 Släpp när datorn piper.
 
 Hjälper det inte? Klicka på **Erase Flash** i flashern och flasha igen.
-Då raderas alla inställningar i radion.
+Då raderas alla inställningar och nycklar i radion — exportera gärna din privata nyckel i appen (eller anteckna repeater-inställningar och lösenord) innan om du kan.
+{{% /details %}}
+
+{{% details title="nRF52 (RAK4631, XIAO nRF52840, T1000-E, T114) dyker inte upp som USB-disk" closed="true" %}}
+- Dubbeltryck snabbare på reset-knappen (RAK4631/XIAO nRF52840/T114). En lysdiod brukar börja pulsera när kortet är i DFU-läge.
+- Prova en annan USB-kabel som klarar dataöverföring.
+- **Seeed T1000-E:** kontrollera att magnetkabeln sitter ordentligt i stiften och håll knappen nedtryckt medan du ansluter och kopplar ur kabeln två gånger.
 {{% /details %}}
 
 {{% details title="För dig som vill använda terminalen (ESP32)" closed="true" %}}
