@@ -11,12 +11,21 @@
   definition: Hur mycket extra data som skickas för att rätta fel.
 - term: Companion
   definition: Firmware för en radio som du använder ihop med appen i telefonen.
+- term: dBi
+  definition: Mått på hur mycket en antenn riktar signalen jämfört med en ideell rundstrålande antenn. Lagom dBi (ofta 3–6 dBi) ger bra balans på 868 MHz; för hög dBi kan göra att noder nära och lägre ner hamnar i skugga.
+- term: dBm
+  definition: Mått på sändeffekt eller mottagen signalstyrka i decibel relativt 1 milliwatt. 27 dBm motsvarar 500 mW.
 - term: Duty cycle
   definition: Hur stor del av tiden en radio får sända. På den frekvens nätet använder är gränsen 10 %.
 - term: Firmware
   definition: Programmet som körs i radion.
 - term: Flasha
   definition: Att installera firmware på radion.
+- term: Flood
+  definition: Sändningssätt där repeatrar skickar vidare ett meddelande i hela nätet (inom vald region). Används för kanalmeddelanden och flood-adverts.
+- term: Fri sikt
+  abbr: LOS
+  definition: Att det inte finns hinder som byggnader, kullar eller tät skog mellan två antenner. Viktigast för räckvidden på 868 MHz.
 - term: Kanal
   definition: En grupp där alla som har gått med ser meddelandena. Public är öppen för alla MeshCore-användare.
 - term: LoRa
@@ -27,12 +36,26 @@
   definition: Den firmware och app som Värmland Mesh använder.
 - term: MQTT
   definition: Ett sätt att skicka data över internet. Vissa noder skickar det de hör till MQTT, så att det syns på kartor.
+- term: NanoVNA
+  definition: Ett litet, prisvärt mätinstrument för att kontrollera att en antenn verkligen är avstämd för 868 MHz.
 - term: Nod
   definition: En radio i nätet. Det kan vara din egen radio eller en repeater.
+- term: Observer
+  definition: En nod kopplad till internet som lyssnar på radiotrafik och skickar det den hör till MQTT, så att noder och grannlänkar syns på kartor.
 - term: Region
   definition: En etikett som styr vilka repeatrar som skickar vidare ett meddelande. Värmland har regionen se17.
 - term: Repeater
   definition: En fast radio som skickar vidare meddelanden åt andra. Den står helst högt.
+- term: Room server
+  definition: En fast nod som fungerar som en gemensam anslagstavla eller chattrum där användare kan läsa och lämna meddelanden även när de inte är online samtidigt.
+- term: RSSI
+  definition: Received Signal Strength Indicator. Mäter hur stark den mottagna radiosignalen är (anges i dBm, närmare 0 är starkare).
+- term: Sensor
+  definition: En nod som skickar mätdata över MeshCore, till exempel temperatur, batterispänning eller väderdata.
+- term: SNR
+  definition: Signal-to-Noise Ratio. Förhållandet mellan radiosignalen och bakgrundsbruset (anges i dB). Högre värde betyder bättre mottagning; LoRa klarar även negativa värden.
 - term: Spreading factor
   abbr: SF
   definition: Hur långsamt varje meddelande sänds. Högre värde når längre men tar mer sändningstid. Alla radior i nätet måste ha samma värde.
+- term: Zero-hop
+  definition: Ett meddelande eller en advert som bara sänds direkt utan att repeatrar skickar den vidare.
